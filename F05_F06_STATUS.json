@@ -1,0 +1,24 @@
+{
+  "release": "TaskAFDY Studio v5.2 \u2014 Microsoft 365 Assurance",
+  "date": "2026-11-19",
+  "f05": {
+    "status": "open",
+    "code_tested": true,
+    "live_tenant_verified": false,
+    "required": "M01-M15 live SharePoint List and Excel two-way acceptance, including failover/concurrency"
+  },
+  "f06": {
+    "status": "implementation_ready_live_acceptance_open",
+    "code_tested": true,
+    "real_oauth_renewal_verified": false,
+    "required": "Actual Entra consent, delegated device enrollment, token expiry, refresh, revocation/ACL review"
+  },
+  "test_evidence": {
+    "total_unittest": 333,
+    "failures": 0,
+    "new_m365_tests": 14,
+    "js_syntax_checks": 5,
+    "synthetic_migration_fixtures": 2
+  },
+  "production_approved": false
+}

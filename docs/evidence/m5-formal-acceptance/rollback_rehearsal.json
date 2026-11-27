@@ -1,0 +1,8 @@
+{
+  "legacy_reads_and_edits_apollo_data": true,
+  "apollo_sees_legacy_edit_after_roll_forward": true,
+  "schema_sha256_unchanged": true,
+  "integrity_check": "ok",
+  "foreign_key_violations": 0,
+  "database": "isolated synthetic SQLite only"
+}

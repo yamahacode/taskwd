@@ -1,0 +1,280 @@
+{
+  "baseline": "TaskAFDY v5.4 M3 source",
+  "modules": 45,
+  "pass_modules": 45,
+  "pass_tests": 460,
+  "failures": [],
+  "matrix": [
+    {
+      "file": "test_alignment_v522.py",
+      "status": "PASS",
+      "tests": 5,
+      "tail": ""
+    },
+    {
+      "file": "test_custom_controls.py",
+      "status": "PASS",
+      "tests": 4,
+      "tail": ""
+    },
+    {
+      "file": "test_design_system.py",
+      "status": "PASS",
+      "tests": 7,
+      "tail": ""
+    },
+    {
+      "file": "test_form_connections.py",
+      "status": "PASS",
+      "tests": 4,
+      "tail": ""
+    },
+    {
+      "file": "test_forms.py",
+      "status": "PASS",
+      "tests": 6,
+      "tail": ""
+    },
+    {
+      "file": "test_m1_packaging.py",
+      "status": "PASS",
+      "tests": 2,
+      "tail": ""
+    },
+    {
+      "file": "test_m1_process_foundation.py",
+      "status": "PASS",
+      "tests": 10,
+      "tail": ""
+    },
+    {
+      "file": "test_m2_process_execution.py",
+      "status": "PASS",
+      "tests": 30,
+      "tail": ""
+    },
+    {
+      "file": "test_m3_process_forms.py",
+      "status": "PASS",
+      "tests": 28,
+      "tail": ""
+    },
+    {
+      "file": "test_offline_readiness.py",
+      "status": "PASS",
+      "tests": 3,
+      "tail": ""
+    },
+    {
+      "file": "test_server.py",
+      "status": "PASS",
+      "tests": 4,
+      "tail": ""
+    },
+    {
+      "file": "test_startup_paths.py",
+      "status": "PASS",
+      "tests": 4,
+      "tail": ""
+    },
+    {
+      "file": "test_v42_workflows.py",
+      "status": "PASS",
+      "tests": 14,
+      "tail": ""
+    },
+    {
+      "file": "test_v43_safety.py",
+      "status": "PASS",
+      "tests": 15,
+      "tail": ""
+    },
+    {
+      "file": "test_v44_access.py",
+      "status": "PASS",
+      "tests": 14,
+      "tail": ""
+    },
+    {
+      "file": "test_v44_approval.py",
+      "status": "PASS",
+      "tests": 13,
+      "tail": ""
+    },
+    {
+      "file": "test_v44_data_setup.py",
+      "status": "PASS",
+      "tests": 14,
+      "tail": ""
+    },
+    {
+      "file": "test_v44_m365.py",
+      "status": "PASS",
+      "tests": 15,
+      "tail": ""
+    },
+    {
+      "file": "test_v44_migration.py",
+      "status": "PASS",
+      "tests": 1,
+      "tail": ""
+    },
+    {
+      "file": "test_v44_queue.py",
+      "status": "PASS",
+      "tests": 11,
+      "tail": ""
+    },
+    {
+      "file": "test_v45_builder.py",
+      "status": "PASS",
+      "tests": 15,
+      "tail": ""
+    },
+    {
+      "file": "test_v46_webhooks.py",
+      "status": "PASS",
+      "tests": 16,
+      "tail": ""
+    },
+    {
+      "file": "test_v47_integrations.py",
+      "status": "PASS",
+      "tests": 20,
+      "tail": ""
+    },
+    {
+      "file": "test_v481_audit_guard.py",
+      "status": "PASS",
+      "tests": 1,
+      "tail": ""
+    },
+    {
+      "file": "test_v481_migration_rehearsal.py",
+      "status": "PASS",
+      "tests": 2,
+      "tail": ""
+    },
+    {
+      "file": "test_v48_assurance.py",
+      "status": "PASS",
+      "tests": 4,
+      "tail": ""
+    },
+    {
+      "file": "test_v48_security.py",
+      "status": "PASS",
+      "tests": 6,
+      "tail": ""
+    },
+    {
+      "file": "test_v49_advanced.py",
+      "status": "PASS",
+      "tests": 18,
+      "tail": ""
+    },
+    {
+      "file": "test_v4_pwa.py",
+      "status": "PASS",
+      "tests": 2,
+      "tail": ""
+    },
+    {
+      "file": "test_v4_release.py",
+      "status": "PASS",
+      "tests": 8,
+      "tail": ""
+    },
+    {
+      "file": "test_v4_ux_focus.py",
+      "status": "PASS",
+      "tests": 8,
+      "tail": ""
+    },
+    {
+      "file": "test_v50_assurance.py",
+      "status": "PASS",
+      "tests": 18,
+      "tail": ""
+    },
+    {
+      "file": "test_v50_mirrors.py",
+      "status": "PASS",
+      "tests": 17,
+      "tail": ""
+    },
+    {
+      "file": "test_v50_upgrade.py",
+      "status": "PASS",
+      "tests": 1,
+      "tail": ""
+    },
+    {
+      "file": "test_v511_closure.py",
+      "status": "PASS",
+      "tests": 9,
+      "tail": ""
+    },
+    {
+      "file": "test_v512_docs.py",
+      "status": "PASS",
+      "tests": 4,
+      "tail": ""
+    },
+    {
+      "file": "test_v51_form_mirrors.py",
+      "status": "PASS",
+      "tests": 22,
+      "tail": ""
+    },
+    {
+      "file": "test_v51_operations.py",
+      "status": "PASS",
+      "tests": 14,
+      "tail": ""
+    },
+    {
+      "file": "test_v521_compact_apollo.py",
+      "status": "PASS",
+      "tests": 4,
+      "tail": ""
+    },
+    {
+      "file": "test_v52_graph_auth.py",
+      "status": "PASS",
+      "tests": 11,
+      "tail": ""
+    },
+    {
+      "file": "test_v52_live_probe_contract.py",
+      "status": "PASS",
+      "tests": 3,
+      "tail": ""
+    },
+    {
+      "file": "test_v52_local_design_system.py",
+      "status": "PASS",
+      "tests": 6,
+      "tail": ""
+    },
+    {
+      "file": "test_v54_form_governance.py",
+      "status": "PASS",
+      "tests": 16,
+      "tail": ""
+    },
+    {
+      "file": "test_v54_workflow_impact.py",
+      "status": "PASS",
+      "tests": 26,
+      "tail": ""
+    },
+    {
+      "file": "test_workflows.py",
+      "status": "PASS",
+      "tests": 5,
+      "tail": ""
+    }
+  ],
+  "elapsed_seconds": 32
+}

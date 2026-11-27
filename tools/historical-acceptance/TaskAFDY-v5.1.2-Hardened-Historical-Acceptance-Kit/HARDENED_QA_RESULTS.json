@@ -1,0 +1,22 @@
+{
+  "edition": "v5.1.2 hardened historical acceptance kit",
+  "test_date_utc": "2026-11-19",
+  "source_scope": "Bundled synthetic fixture databases only",
+  "legacy_v43_fixture": {
+    "migration_and_restore": "PASSED_SAMPLED_TEST",
+    "original_input_unchanged": true,
+    "local_health": "attention (expected for old fixture without current tables/backup freshness)"
+  },
+  "legacy_v49_fixture": {
+    "migration_and_restore": "PASSED_SAMPLED_TEST",
+    "original_input_unchanged": true,
+    "local_health": "attention (expected for old fixture without current tables/backup freshness)"
+  },
+  "runner_guardrail_unit_tests": {
+    "passed": 11,
+    "failed": 0
+  },
+  "historical_business_database_tested": false,
+  "historical_business_acceptance_complete": false,
+  "production_signoff": false
+}

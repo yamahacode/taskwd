@@ -1,0 +1,59 @@
+name: Controlled historical SQLite acceptance
+
+# Manual only. Never run untrusted PR code on a data-bearing self-hosted runner.
+# Manual dispatch from protected main only; environment reviewers approve the exact run/commit.
+on:
+  workflow_dispatch:
+    inputs:
+      approved_sha256:
+        description: 'SHA-256 of the owner-approved SANITIZED offline SQLite snapshot'
+        required: true
+        type: string
+      owner_approval:
+        description: 'Confirm data owner authorized this isolated, sanitized snapshot for acceptance'
+        required: true
+        type: boolean
+
+permissions:
+  contents: read
+
+jobs:
+  historical:
+    name: Approved offline SQLite migration and restore (not production)
+    # Dedicated, isolated runner: never put operational data on general public runners.
+    runs-on: [self-hosted, linux, taskafdy-historical-acceptance]
+    environment: historical-data-acceptance
+    timeout-minutes: 30
+    if: ${{ github.ref == 'refs/heads/main' && inputs.owner_approval == true }}
+    steps:
+      - name: Checkout trusted release-candidate ref
+        uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+          # Pin the exact main commit selected at manual dispatch; never run moving/unreviewed PR code.
+          ref: ${{ github.sha }}
+      - name: Validate approved source and rehearse against disposable copies
+        env:
+          TASKAFDY_ACCEPTANCE_DB: ${{ vars.TASKAFDY_APPROVED_SNAPSHOT_PATH }}
+          EXPECTED_SHA256: ${{ inputs.approved_sha256 }}
+          PYTHONDONTWRITEBYTECODE: '1'
+        shell: bash
+        run: |
+          set -euo pipefail
+          test -n "$TASKAFDY_ACCEPTANCE_DB" || { echo "No approved snapshot path configured"; exit 1; }
+          python3 tests/release_snapshot_acceptance.py \
+            --database "$TASKAFDY_ACCEPTANCE_DB" \
+            --sha256 "$EXPECTED_SHA256" \
+            --workspace "$GITHUB_WORKSPACE" \
+            --report "$RUNNER_TEMP/taskafdy-historical-redacted.json"
+      - name: Upload only redacted receipt (never database or secrets)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: taskafdy-historical-redacted-receipt
+          path: ${{ runner.temp }}/taskafdy-historical-redacted.json
+          if-no-files-found: warn
+          retention-days: 7
+      - name: Remove local receipt from the runner
+        if: always()
+        run: rm -f "$RUNNER_TEMP/taskafdy-historical-redacted.json"

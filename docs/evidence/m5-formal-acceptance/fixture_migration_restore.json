@@ -1,0 +1,19 @@
+{
+ "source": "synthetic repository fixtures only",
+ "results": {
+  "legacy_v43.sqlite3": {
+   "database_acceptance_passed": true,
+   "source_unchanged": true,
+   "sha256": "787830e689f9632bc16da4ae6fbf1d35d620492215173567ac31c37da3b69756",
+   "restored_rows": 4,
+   "mismatches": []
+  },
+  "legacy_v49_sample.sqlite3": {
+   "database_acceptance_passed": true,
+   "source_unchanged": true,
+   "sha256": "182947394adbc32cca2e8fe8f150ed6ce0acef76f82e0c8aff26a8a73c29545b",
+   "restored_rows": 7,
+   "mismatches": []
+  }
+ }
+}

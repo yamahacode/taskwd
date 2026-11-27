@@ -1,0 +1,21 @@
+{
+  "scenario": "Synthetic v5.4 to M1 schema migration",
+  "real_business_data": false,
+  "status": "passed",
+  "baseline_tables": 52,
+  "m1_tables": 58,
+  "legacy_counts_unchanged": {
+    "users": 1,
+    "workspaces": 1,
+    "members": 1,
+    "tasks": 1,
+    "forms": 1,
+    "form_submissions": 1,
+    "workflows": 1
+  },
+  "created_process_instance": 1,
+  "pre_upgrade_backup_unchanged": true,
+  "restored_process_instance": true,
+  "sqlite_integrity_check": "ok",
+  "foreign_key_errors": 0
+}

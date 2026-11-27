@@ -1,0 +1,154 @@
+/* TaskAFDY v5.2.1 — Apollo-inspired compact local experience.
+   Generic UiPath Apollo UI icons are MIT licensed; see third_party/.
+   The application keeps text labels for navigation and critical actions. */
+.apollo-ui-icon {
+  display: inline-block;
+  flex: none;
+  width: 18px;
+  height: 18px;
+  vertical-align: -0.15em;
+  background-color: currentColor;
+  -webkit-mask-position: center;
+  mask-position: center;
+  -webkit-mask-repeat: no-repeat;
+  mask-repeat: no-repeat;
+  -webkit-mask-size: contain;
+  mask-size: contain;
+}
+
+.apollo-ui-icon-overview { -webkit-mask-image: url("/apollo-icons/overview.svg"); mask-image: url("/apollo-icons/overview.svg"); }
+.apollo-ui-icon-workitems { -webkit-mask-image: url("/apollo-icons/workitems.svg"); mask-image: url("/apollo-icons/workitems.svg"); }
+.apollo-ui-icon-workitem { -webkit-mask-image: url("/apollo-icons/workitem.svg"); mask-image: url("/apollo-icons/workitem.svg"); }
+.apollo-ui-icon-tasks { -webkit-mask-image: url("/apollo-icons/tasks.svg"); mask-image: url("/apollo-icons/tasks.svg"); }
+.apollo-ui-icon-workboard { -webkit-mask-image: url("/apollo-icons/workboard.svg"); mask-image: url("/apollo-icons/workboard.svg"); }
+.apollo-ui-icon-myday { -webkit-mask-image: url("/apollo-icons/myday.svg"); mask-image: url("/apollo-icons/myday.svg"); }
+.apollo-ui-icon-clients { -webkit-mask-image: url("/apollo-icons/clients.svg"); mask-image: url("/apollo-icons/clients.svg"); }
+.apollo-ui-icon-invoices { -webkit-mask-image: url("/apollo-icons/invoices.svg"); mask-image: url("/apollo-icons/invoices.svg"); }
+.apollo-ui-icon-team { -webkit-mask-image: url("/apollo-icons/team.svg"); mask-image: url("/apollo-icons/team.svg"); }
+.apollo-ui-icon-insights { -webkit-mask-image: url("/apollo-icons/insights.svg"); mask-image: url("/apollo-icons/insights.svg"); }
+.apollo-ui-icon-activity { -webkit-mask-image: url("/apollo-icons/activity.svg"); mask-image: url("/apollo-icons/activity.svg"); }
+.apollo-ui-icon-settings { -webkit-mask-image: url("/apollo-icons/settings.svg"); mask-image: url("/apollo-icons/settings.svg"); }
+.apollo-ui-icon-admin { -webkit-mask-image: url("/apollo-icons/admin.svg"); mask-image: url("/apollo-icons/admin.svg"); }
+.apollo-ui-icon-workflows { -webkit-mask-image: url("/apollo-icons/workflows.svg"); mask-image: url("/apollo-icons/workflows.svg"); }
+.apollo-ui-icon-forms { -webkit-mask-image: url("/apollo-icons/forms.svg"); mask-image: url("/apollo-icons/forms.svg"); }
+.apollo-ui-icon-form { -webkit-mask-image: url("/apollo-icons/form.svg"); mask-image: url("/apollo-icons/form.svg"); }
+.apollo-ui-icon-formbuilder { -webkit-mask-image: url("/apollo-icons/formbuilder.svg"); mask-image: url("/apollo-icons/formbuilder.svg"); }
+.apollo-ui-icon-formfill { -webkit-mask-image: url("/apollo-icons/formfill.svg"); mask-image: url("/apollo-icons/formfill.svg"); }
+.apollo-ui-icon-formsubmissions { -webkit-mask-image: url("/apollo-icons/formsubmissions.svg"); mask-image: url("/apollo-icons/formsubmissions.svg"); }
+.apollo-ui-icon-documentation { -webkit-mask-image: url("/apollo-icons/documentation.svg"); mask-image: url("/apollo-icons/documentation.svg"); }
+.apollo-ui-icon-search { -webkit-mask-image: url("/apollo-icons/search.svg"); mask-image: url("/apollo-icons/search.svg"); }
+.apollo-ui-icon-plus { -webkit-mask-image: url("/apollo-icons/plus.svg"); mask-image: url("/apollo-icons/plus.svg"); }
+.apollo-ui-icon-chevron { -webkit-mask-image: url("/apollo-icons/chevron.svg"); mask-image: url("/apollo-icons/chevron.svg"); }
+.apollo-ui-icon-menu { -webkit-mask-image: url("/apollo-icons/menu.svg"); mask-image: url("/apollo-icons/menu.svg"); }
+.apollo-ui-icon-arrow { -webkit-mask-image: url("/apollo-icons/arrow.svg"); mask-image: url("/apollo-icons/arrow.svg"); }
+.apollo-ui-icon-lock { -webkit-mask-image: url("/apollo-icons/lock.svg"); mask-image: url("/apollo-icons/lock.svg"); }
+.apollo-ui-icon-download { -webkit-mask-image: url("/apollo-icons/download.svg"); mask-image: url("/apollo-icons/download.svg"); }
+.apollo-ui-icon-mail { -webkit-mask-image: url("/apollo-icons/mail.svg"); mask-image: url("/apollo-icons/mail.svg"); }
+.apollo-ui-icon-check { -webkit-mask-image: url("/apollo-icons/check.svg"); mask-image: url("/apollo-icons/check.svg"); }
+.apollo-ui-icon-undo { -webkit-mask-image: url("/apollo-icons/undo.svg"); mask-image: url("/apollo-icons/undo.svg"); }
+.apollo-ui-icon-edit { -webkit-mask-image: url("/apollo-icons/edit.svg"); mask-image: url("/apollo-icons/edit.svg"); }
+.apollo-ui-icon-trash { -webkit-mask-image: url("/apollo-icons/trash.svg"); mask-image: url("/apollo-icons/trash.svg"); }
+.apollo-ui-icon-info { -webkit-mask-image: url("/apollo-icons/info.svg"); mask-image: url("/apollo-icons/info.svg"); }
+.apollo-ui-icon-layout { -webkit-mask-image: url("/apollo-icons/layout.svg"); mask-image: url("/apollo-icons/layout.svg"); }
+
+/* Compact but readable. Input and icon-only touch targets remain usable. */
+@media (min-width: 901px) {
+  .sidebar { width: 236px; flex-basis: 236px; padding: 15px 10px; }
+  .sidebar-brand { padding-bottom: 14px; }
+  .sidebar-nav .nav-caption { margin: 13px 12px 5px; letter-spacing: 1px; }
+  .sidebar-nav .nav-link { min-height: 36px; padding: 7px 11px; margin-bottom: 0; gap: 10px; }
+  .content { padding: clamp(16px,2vw,27px); }
+  .topbar { height: 61px; min-height: 61px; padding-inline: clamp(16px,2vw,28px); }
+  .heading-row, .page-heading { margin-bottom: 17px; }
+}
+:where(.wf-library-items, .wf-action-list, .fb-field-list, .ds-editor) {
+  scrollbar-gutter: stable;
+}
+:where(.wf-step-panel, .fb-inspector, .fb-library) { scroll-margin-top: 12px; }
+:where(.wf-step-panel, .fb-inspector) :where(p.small-note, .help-text, .field-hint) {
+  line-height: 1.35;
+}
+:where(.btn, .top-create, .icon-action, .circle-icon, .nav-link) > .apollo-ui-icon {
+  flex-shrink: 0;
+}
+:where(.icon-action, .circle-icon, .workspace-refresh, .profile-logout) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+}
+:where(.nav-link, .btn, .circle-icon, .top-create, .fb-type-button, .wf-template, .admin-shortcut) {
+  -webkit-tap-highlight-color: transparent;
+}
+:where(.nav-link, .btn, .circle-icon, .top-create, .fb-type-button, .wf-template, .admin-shortcut):focus-visible {
+  outline: 3px solid var(--ds-focus);
+  outline-offset: 2px;
+}
+:where(.wf-step-panel, .fb-library, .fb-inspector, .settings-card, .admin-shortcut) {
+  box-shadow: var(--shadow);
+}
+:where(.form-field, .fb-inspector, .ds-field) label { line-height: 1.35; }
+/* Preserve minimum touch target sizes on mobile. */
+@media (max-width: 900px) {
+  :where(.nav-link, .icon-action, .circle-icon, .top-create, .mobile-toggle, .fb-type-button) {
+    min-height: 44px;
+  }
+  .heading-row, .page-heading { gap: 12px; margin-bottom: 15px; }
+  .content { padding: 16px; }
+}
+@media (max-width: 610px) {
+  .top-actions .top-create > span { display: none; }
+  .top-actions .top-create { min-width: 44px; min-height: 44px; }
+  .topbar { padding-inline: 12px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .apollo-ui-icon, :where(.nav-link, .btn, .icon-action) { transition: none !important; }
+}
+
+/* Help stays short until the reader opens a topic. Native details are
+   accessible with Enter/Space; nothing is removed from documentation. */
+.docs-grid { gap: 12px; }
+.docs-grid .doc-section { padding: 0; overflow: hidden; align-self: start; }
+.doc-section > summary {
+  display: flex; align-items: center; gap: 10px;
+  padding: 15px 16px;
+  list-style: none; cursor: pointer;
+  font-weight: 700; min-height: 48px;
+}
+.doc-section > summary::-webkit-details-marker { display: none; }
+.doc-section > summary .apollo-ui-icon { transition: transform 140ms ease; }
+.doc-section[open] > summary .apollo-ui-icon { transform: rotate(90deg); }
+.doc-section-body { border-top: 1px solid var(--line); padding: 12px 16px 16px; }
+.doc-section-body :first-child { margin-top: 0; }
+.doc-section-body :last-child { margin-bottom: 0; }
+.doc-section > summary:focus-visible { outline: 3px solid var(--ds-focus); outline-offset: -3px; }
+.doc-hero { padding: 18px 20px; }
+.doc-hero h2 { margin-block: 0 6px; }
+@media (max-width: 900px) { .doc-section > summary { min-height: 48px; } }
+@media (prefers-reduced-motion: reduce) { .doc-section > summary .apollo-ui-icon { transition: none; } }
+
+/* v5.2.2: preserve Apollo icon spans inside icon-first header buttons.
+   Legacy responsive rules hide direct spans to remove *text* labels; the
+   icons are spans too and must remain visible at narrow breakpoints. */
+.quick-search > .apollo-ui-icon,
+.top-create > .apollo-ui-icon {
+  display: inline-block !important;
+}
+
+/* Off-canvas navigation must not receive keyboard focus while closed. */
+@media (max-width: 900px) {
+  .layout .sidebar { visibility: hidden; pointer-events: none; }
+  .layout .sidebar.open { visibility: visible; pointer-events: auto; }
+}
+/* v5.4 governed compact form-stage controls */
+.fb-stage-controls{padding:9px 12px;margin-bottom:9px}
+.fb-stage-tabs{display:flex;align-items:center;flex-wrap:wrap;gap:5px}
+.fb-stage-tabs .btn{max-width:190px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.fb-stage-edit{display:flex;align-items:center;gap:7px;margin-top:8px}
+.fb-stage-edit label,.fb-stage-hint{font-size:12px;color:var(--text-muted,#667085)}
+.fb-stage-edit input{flex:1;min-width:80px;max-width:320px;height:31px}
+.fb-stage-divider{font-size:12px;font-weight:650;padding:10px 6px 4px;border-bottom:1px solid var(--border,#e5e7eb);margin:8px 0 5px}
+.fb-fill-stages{display:flex;flex-wrap:wrap;gap:6px;padding:10px 0 13px;border-bottom:1px solid var(--border,#e5e7eb)}
+.fb-fill-stage{font-size:12px;padding:6px 10px;border-radius:4px;background:var(--surface-soft,#f2f4f7);color:var(--text-muted,#667085)}
+.fb-fill-stage.active{font-weight:650;color:var(--accent,#0865c6);background:var(--surface,#eef4ff)}
+.fb-version-row{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:7px 0;border-bottom:1px solid var(--border,#e5e7eb)}
+@media(max-width:560px){.fb-stage-edit{flex-wrap:wrap}.fb-stage-edit input{flex-basis:100%;max-width:none}.fb-fill-stage{font-size:11px;padding:4px 7px}}

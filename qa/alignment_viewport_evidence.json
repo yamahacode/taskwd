@@ -1,0 +1,35 @@
+{
+  "baseline_source_version": "v5.2.1",
+  "updated_browser_scan_version": "v5.2.2 (search + current-page fixes, before final mobile-sidebar keyboard correction)",
+  "baseline_principal_views": 18,
+  "baseline_responsive_renders": 54,
+  "additional_wide_phone_renders": 20,
+  "updated_search_renders": 30,
+  "viewports_px": [
+    320,
+    390,
+    768,
+    1024,
+    1440
+  ],
+  "document_overflow_baseline": 0,
+  "document_overflow_updated": 0,
+  "javascript_errors_baseline": 0,
+  "javascript_errors_updated": 0,
+  "search_icons_visible_updated": 30,
+  "expected_hidden_offcanvas_flags_before_sidebar_fix": 66,
+  "last_css_sidebar_fix_verified_by": "Chromium mobile 320 px interaction test: sidebar hidden/visible state, aria-expanded and task dialog bounds passed; no JS errors",
+  "notes": "Synthetic backend/account; no real business data. Repeated viewport scans, not exhaustive page-by-page functional acceptance.",
+  "mobile_interaction_test": {
+    "viewport_px": 320,
+    "passed": true,
+    "menu_closed_visibility": "hidden",
+    "menu_open_visibility": "visible",
+    "menu_aria_expanded": "true/false",
+    "task_dialog_bounds": [
+      0,
+      320
+    ],
+    "javascript_errors": 0
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "tasks_seeded": 2000,
+  "conditions": {
+    "browser": "Chromium headless (Playwright)",
+    "cpu_throttling": "none",
+    "network": "loopback, no throttling",
+    "build": "frontend/wind/dist via vite preview",
+    "database": "temporary SQLite, synthetic rows only"
+  },
+  "seed_seconds": 12.4,
+  "render_with_n_tasks": {
+    "all_tasks_first_render_ms": 575,
+    "all_tasks_dom_rows": 2000,
+    "search_filter_to_single_row_ms": 93,
+    "board_first_render_ms": 709,
+    "board_dom_cards": 2000,
+    "my_work_first_render_ms": 32,
+    "insights_first_render_ms": 352
+  },
+  "navigation_with_n_tasks": {
+    "Calendar": {
+      "median_ms": 59,
+      "max_ms": 348,
+      "first_ms": 348
+    },
+    "Team": {
+      "median_ms": 52,
+      "max_ms": 360,
+      "first_ms": 360
+    },
+    "Settings": {
+      "median_ms": 50,
+      "max_ms": 355,
+      "first_ms": 355
+    },
+    "Insights": {
+      "median_ms": 52,
+      "max_ms": 349,
+      "first_ms": 349
+    },
+    "Activity": {
+      "median_ms": 47,
+      "max_ms": 837,
+      "first_ms": 837
+    }
+  },
+  "main_thread_long_task_total_ms_during_navigation_loop": 0,
+  "backend_down": {
+    "shell_stays_visible": true,
+    "visible_error_or_alert": true
+  },
+  "backend_restart": {
+    "session_survived_without_relogin": true,
+    "tasks_after_restart": 2000
+  },
+  "uncaught_page_errors": 0
+}

@@ -1,0 +1,33 @@
+{
+  "name": "taskafdy-apollo-frontend-vnext",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build",
+    "test": "node --test src/*.test.mjs",
+    "check": "npm run test && npm run typecheck && npm run build && npm run budget",
+    "typecheck": "tsc --noEmit",
+    "budget": "node scripts/check-bundle-budget.mjs"
+  },
+  "dependencies": {
+    "@uipath/apollo-core": "5.15.2",
+    "@uipath/apollo-wind": "2.76.0",
+    "lucide-react": "0.577.0",
+    "react": "19.2.0",
+    "react-dom": "19.2.0",
+    "@uipath/apollo-react": "7.17.0"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.0",
+    "@types/node": "^22.15.0"
+  },
+  "overrides": {
+    "@tiptap/extensions": "3.34.0",
+    "rollup": "4.68.7"
+  }
+}

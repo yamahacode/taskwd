@@ -1,0 +1,72 @@
+{
+  "release": "TaskAFDY Studio v5.4 + M1 Process Foundation",
+  "source_baseline": "TaskAFDY-Studio-v5.4-Governed-Forms-Simulated-Acceptance.zip",
+  "source_baseline_sha256": "dfc53b4a07a1a3ce7817644f900e8509cea8cbedf4ac608c2b44b698b278402f",
+  "decision": "STAGING_VERIFIED_PRODUCTION_UNAUTHORIZED",
+  "date": "2026-11-19",
+  "m1_components": [
+    "process_foundation.py",
+    "static/process_ui.js",
+    "tests/test_m1_process_foundation.py",
+    "tests/test_m1_packaging.py",
+    "tests/migration_m1_acceptance.py"
+  ],
+  "process_tables": [
+    "process_definitions",
+    "process_versions",
+    "process_instances",
+    "process_step_instances",
+    "process_task_links",
+    "process_events"
+  ],
+  "regression": {
+    "command": "python -m unittest discover -s tests -p test_*.py -q",
+    "result": "PASS",
+    "tests": 402,
+    "failures": 0,
+    "duration_seconds": 73.052
+  },
+  "m1_contract": {
+    "tests": 10,
+    "result": "PASS"
+  },
+  "packaging_contract": {
+    "tests": 2,
+    "result": "PASS"
+  },
+  "synthetic_migration": {
+    "scenario": "Synthetic v5.4 to M1 schema migration",
+    "real_business_data": false,
+    "status": "passed",
+    "baseline_tables": 52,
+    "m1_tables": 58,
+    "legacy_counts_unchanged": {
+      "users": 1,
+      "workspaces": 1,
+      "members": 1,
+      "tasks": 1,
+      "forms": 1,
+      "form_submissions": 1,
+      "workflows": 1
+    },
+    "created_process_instance": 1,
+    "pre_upgrade_backup_unchanged": true,
+    "restored_process_instance": true,
+    "sqlite_integrity_check": "ok",
+    "foreign_key_errors": 0
+  },
+  "browser_simulation": {
+    "result": "BLOCKED",
+    "reason": "Chromium net::ERR_BLOCKED_BY_ADMINISTRATOR at loopback URL; no interaction acceptance claimed"
+  },
+  "javascript_syntax": "PASS",
+  "python_compilation": "PASS",
+  "production_gates": [
+    "authorized historical database",
+    "installed Windows/browser acceptance",
+    "live Microsoft 365",
+    "security review",
+    "explicit production authorization"
+  ],
+  "scope_limitation": "M1 does not implement step transitions, approvals, conditional routing or form bindings."
+}

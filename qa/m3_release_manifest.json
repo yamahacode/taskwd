@@ -1,0 +1,57 @@
+{
+  "release": "TaskAFDY Studio v5.4 M3",
+  "baseline": "M2 process execution staging archive",
+  "baseline_sha256": "2a91847f3b3385102890e11b220be1a167722b247a5fc265208a23ca44009c66",
+  "regression": {
+    "modules": 45,
+    "pass_modules": 45,
+    "pass_tests": 460,
+    "failures": [],
+    "elapsed_seconds": 32
+  },
+  "migration": {
+    "baseline": "M2 synthetic data only",
+    "initial_tables": 59,
+    "m3_tables": 60,
+    "original_rows": {
+      "users": 1,
+      "workspaces": 1,
+      "tasks": 1,
+      "forms": 1,
+      "form_submissions": 1,
+      "form_versions": 1,
+      "process_versions": 1,
+      "process_instances": 1,
+      "process_events": 2
+    },
+    "upgraded_rows": {
+      "users": 1,
+      "workspaces": 1,
+      "tasks": 1,
+      "forms": 1,
+      "form_submissions": 1,
+      "form_versions": 1,
+      "process_versions": 1,
+      "process_instances": 1,
+      "process_events": 2
+    },
+    "restored_rows": {
+      "users": 1,
+      "workspaces": 1,
+      "tasks": 1,
+      "forms": 1,
+      "form_submissions": 1,
+      "form_versions": 1,
+      "process_versions": 1,
+      "process_instances": 1,
+      "process_events": 2
+    },
+    "integrity_check": "ok",
+    "foreign_key_errors": 0,
+    "restore_integrity": "ok",
+    "process_form_submissions_table": true,
+    "passed": true
+  },
+  "browser_acceptance": "Blocked by Chromium browser policy; not passed",
+  "production_authorized": false
+}

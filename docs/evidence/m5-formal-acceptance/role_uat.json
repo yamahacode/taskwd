@@ -1,0 +1,395 @@
+{
+  "note": "automated role scenarios on isolated synthetic SQLite; formal human UAT remains PENDING",
+  "rows": [
+    {
+      "role": "Owner",
+      "scenario": "Add admin to workspace",
+      "expected": "200/201",
+      "actual": 201,
+      "status": "PASS",
+      "evidence": "POST /api/w/1/members role=admin"
+    },
+    {
+      "role": "Owner",
+      "scenario": "Add member to workspace",
+      "expected": "200/201",
+      "actual": 201,
+      "status": "PASS",
+      "evidence": "POST /api/w/1/members role=member"
+    },
+    {
+      "role": "Owner",
+      "scenario": "Add viewer to workspace",
+      "expected": "200/201",
+      "actual": 201,
+      "status": "PASS",
+      "evidence": "POST /api/w/1/members role=viewer"
+    },
+    {
+      "role": "Owner",
+      "scenario": "Team roster lists all four roles",
+      "expected": "owner/admin/member/viewer present",
+      "actual": [
+        "admin",
+        "member",
+        "owner",
+        "viewer"
+      ],
+      "status": "PASS",
+      "evidence": "GET /api/w/1/members"
+    },
+    {
+      "role": "Owner",
+      "scenario": "Data Setup: create collection",
+      "expected": "200/201",
+      "actual": 201,
+      "status": "PASS",
+      "evidence": "POST /api/w/1/data-setup"
+    },
+    {
+      "role": "Owner",
+      "scenario": "Data Setup governance settings (owner-only)",
+      "expected": "200",
+      "actual": 200,
+      "status": "PASS",
+      "evidence": "PATCH /api/w/1/data-settings"
+    },
+    {
+      "role": "Owner",
+      "scenario": "Integration configuration visible (webhooks)",
+      "expected": "200",
+      "actual": 200,
+      "status": "PASS",
+      "evidence": "GET /api/w/1/webhooks"
+    },
+    {
+      "role": "Owner",
+      "scenario": "Workflow governance: create workflow",
+      "expected": "200/201",
+      "actual": 201,
+      "status": "PASS",
+      "evidence": "POST /api/w/1/workflows"
+    },
+    {
+      "role": "Owner",
+      "scenario": "OBSERVATION: malformed workflow trigger (object) is rejected with a client error",
+      "expected": "4xx",
+      "actual": 500,
+      "status": "OBSERVATION-BACKEND",
+      "evidence": "POST /api/w/1/workflows; backend recommendation BE-REC-01 (unhandled TypeError -> HTTP 500; UI unaffected)"
+    },
+    {
+      "role": "Owner",
+      "scenario": "Audit visibility: audit-integrity verification",
+      "expected": "200 with ok result",
+      "actual": {
+        "status": 200,
+        "ok": true
+      },
+      "status": "PASS",
+      "evidence": "GET /api/w/1/audit-integrity"
+    },
+    {
+      "role": "Owner",
+      "scenario": "Owner can grant administrator role",
+      "expected": "200",
+      "actual": 200,
+      "status": "PASS",
+      "evidence": "PATCH /api/w/1/members/<member> role=admin"
+    },
+    {
+      "role": "Owner",
+      "scenario": "Owner can change an administrator's role",
+      "expected": "200",
+      "actual": 200,
+      "status": "PASS",
+      "evidence": "PATCH /api/w/1/members/<admin>"
+    },
+    {
+      "role": "Administrator",
+      "scenario": "Form/Data Setup configuration: create collection",
+      "expected": "200/201",
+      "actual": 201,
+      "status": "PASS",
+      "evidence": "POST /api/w/1/data-setup"
+    },
+    {
+      "role": "Administrator",
+      "scenario": "Integration configuration visible",
+      "expected": "200",
+      "actual": 200,
+      "status": "PASS",
+      "evidence": "GET /api/w/1/webhooks"
+    },
+    {
+      "role": "Administrator",
+      "scenario": "Audit visibility",
+      "expected": "200",
+      "actual": 200,
+      "status": "PASS",
+      "evidence": "GET /api/w/1/audit-integrity"
+    },
+    {
+      "role": "Administrator",
+      "scenario": "Team management: change a viewer to member",
+      "expected": "200",
+      "actual": 200,
+      "status": "PASS",
+      "evidence": "PATCH /api/w/1/members/<viewer>"
+    },
+    {
+      "role": "Administrator",
+      "scenario": "Cannot grant admin role (owner-only)",
+      "expected": "403",
+      "actual": 403,
+      "status": "PASS",
+      "evidence": "PATCH /api/w/1/members/<member> role=admin"
+    },
+    {
+      "role": "Administrator",
+      "scenario": "Cannot change an administrator's role (owner-only; checked before the self-change guard)",
+      "expected": "403",
+      "actual": 403,
+      "status": "PASS",
+      "evidence": "PATCH /api/w/1/members/<self> (server.py:1690)"
+    },
+    {
+      "role": "Administrator",
+      "scenario": "Cannot change owner-only governance settings",
+      "expected": "403",
+      "actual": 403,
+      "status": "PASS",
+      "evidence": "PATCH /api/w/1/data-settings"
+    },
+    {
+      "role": "Member",
+      "scenario": "Task management: create task",
+      "expected": "200/201",
+      "actual": 201,
+      "status": "PASS",
+      "evidence": "POST /api/w/1/tasks"
+    },
+    {
+      "role": "Member",
+      "scenario": "Task management: update status",
+      "expected": "200",
+      "actual": 200,
+      "status": "PASS",
+      "evidence": "PATCH /api/tasks/1"
+    },
+    {
+      "role": "Member",
+      "scenario": "Work Item update: create",
+      "expected": "200/201",
+      "actual": 201,
+      "status": "PASS",
+      "evidence": "POST /api/w/1/work-items"
+    },
+    {
+      "role": "Member",
+      "scenario": "Cannot manage users",
+      "expected": "403",
+      "actual": 403,
+      "status": "PASS",
+      "evidence": "POST /api/w/1/members"
+    },
+    {
+      "role": "Member",
+      "scenario": "Cannot create Data Setup collections",
+      "expected": "403",
+      "actual": 403,
+      "status": "PASS",
+      "evidence": "POST /api/w/1/data-setup"
+    },
+    {
+      "role": "Member",
+      "scenario": "Cannot read integration configuration",
+      "expected": "403",
+      "actual": 403,
+      "status": "PASS",
+      "evidence": "GET /api/w/1/webhooks"
+    },
+    {
+      "role": "Member",
+      "scenario": "Cannot change governance settings",
+      "expected": "403",
+      "actual": 403,
+      "status": "PASS",
+      "evidence": "PATCH /api/w/1/data-settings"
+    },
+    {
+      "role": "Viewer",
+      "scenario": "Read-only: list tasks",
+      "expected": "200",
+      "actual": 200,
+      "status": "PASS",
+      "evidence": "GET /api/w/1/tasks"
+    },
+    {
+      "role": "Viewer",
+      "scenario": "Rejects task create",
+      "expected": "403",
+      "actual": 403,
+      "status": "PASS",
+      "evidence": "POST /api/w/1/tasks"
+    },
+    {
+      "role": "Viewer",
+      "scenario": "Rejects task edit",
+      "expected": "403",
+      "actual": 403,
+      "status": "PASS",
+      "evidence": "PATCH /api/tasks/1"
+    },
+    {
+      "role": "Viewer",
+      "scenario": "Rejects work-item create",
+      "expected": "403",
+      "actual": 403,
+      "status": "PASS",
+      "evidence": "POST /api/w/1/work-items"
+    },
+    {
+      "role": "Viewer",
+      "scenario": "Rejected writes left state unchanged",
+      "expected": "no viewer task; status still 'progress'",
+      "actual": {
+        "viewer_task_present": false,
+        "status": "progress"
+      },
+      "status": "PASS",
+      "evidence": "owner re-read of task list"
+    },
+    {
+      "role": "Viewer",
+      "scenario": "Workspace isolation: non-member cannot read tasks",
+      "expected": "404",
+      "actual": 404,
+      "status": "PASS",
+      "evidence": "GET /api/w/1/tasks as outsider"
+    },
+    {
+      "role": "Viewer",
+      "scenario": "Workspace isolation: non-member cannot create tasks",
+      "expected": "404",
+      "actual": 404,
+      "status": "PASS",
+      "evidence": "POST /api/w/1/tasks as outsider"
+    },
+    {
+      "role": "Viewer",
+      "scenario": "Workspace isolation: non-member cannot read roster",
+      "expected": "404",
+      "actual": 404,
+      "status": "PASS",
+      "evidence": "GET /api/w/1/members as outsider"
+    },
+    {
+      "role": "Owner",
+      "scenario": "Navigation includes Administration",
+      "expected": "present",
+      "actual": true,
+      "status": "PASS",
+      "evidence": "nav=['Overview', 'My Work', 'My Day', 'All Tasks', 'Task Board', 'Calendar', 'Work Items', 'Team', 'Insights', 'Activity', 'Custom Pages', 'Settings', 'Help & Documentation', 'Processes', 'Forms', 'Administration']"
+    },
+    {
+      "role": "Administrator",
+      "scenario": "Navigation includes Administration",
+      "expected": "present",
+      "actual": true,
+      "status": "PASS",
+      "evidence": "nav=['Overview', 'My Work', 'My Day', 'All Tasks', 'Task Board', 'Calendar', 'Work Items', 'Team', 'Insights', 'Activity', 'Custom Pages', 'Settings', 'Help & Documentation', 'Processes', 'Forms', 'Administration']"
+    },
+    {
+      "role": "Member",
+      "scenario": "Navigation hides Administration",
+      "expected": "absent",
+      "actual": true,
+      "status": "PASS",
+      "evidence": "nav=['Overview', 'My Work', 'My Day', 'All Tasks', 'Task Board', 'Calendar', 'Work Items', 'Team', 'Insights', 'Activity', 'Custom Pages', 'Settings', 'Help & Documentation', 'Processes', 'Forms']"
+    },
+    {
+      "role": "Viewer",
+      "scenario": "Navigation hides Administration",
+      "expected": "absent",
+      "actual": true,
+      "status": "PASS",
+      "evidence": "nav=['Overview', 'My Work', 'My Day', 'All Tasks', 'Task Board', 'Calendar', 'Work Items', 'Team', 'Insights', 'Activity', 'Custom Pages', 'Settings', 'Help & Documentation', 'Processes', 'Forms']"
+    },
+    {
+      "role": "Owner",
+      "scenario": "Navigation includes Team roster (read-only for non-admins)",
+      "expected": "present",
+      "actual": true,
+      "status": "PASS",
+      "evidence": "nav"
+    },
+    {
+      "role": "Administrator",
+      "scenario": "Navigation includes Team roster (read-only for non-admins)",
+      "expected": "present",
+      "actual": true,
+      "status": "PASS",
+      "evidence": "nav"
+    },
+    {
+      "role": "Member",
+      "scenario": "Navigation includes Team roster (read-only for non-admins)",
+      "expected": "present",
+      "actual": true,
+      "status": "PASS",
+      "evidence": "nav"
+    },
+    {
+      "role": "Viewer",
+      "scenario": "Navigation includes Team roster (read-only for non-admins)",
+      "expected": "present",
+      "actual": true,
+      "status": "PASS",
+      "evidence": "nav"
+    },
+    {
+      "role": "Viewer",
+      "scenario": "UI offers no task creation",
+      "expected": "0 'New task' buttons",
+      "actual": 0,
+      "status": "PASS",
+      "evidence": "Overview as viewer"
+    },
+    {
+      "role": "Member",
+      "scenario": "UI offers task creation",
+      "expected": ">=1 'New task' button",
+      "actual": 1,
+      "status": "PASS",
+      "evidence": "Overview as member"
+    },
+    {
+      "role": "Member",
+      "scenario": "My Day opens",
+      "expected": "heading visible",
+      "actual": "visible",
+      "status": "PASS",
+      "evidence": "UI My Day"
+    },
+    {
+      "role": "Member",
+      "scenario": "Calendar opens",
+      "expected": "heading visible",
+      "actual": "visible",
+      "status": "PASS",
+      "evidence": "UI Calendar"
+    },
+    {
+      "role": "All",
+      "scenario": "No uncaught page errors during role scenarios",
+      "expected": "0",
+      "actual": 0,
+      "status": "PASS",
+      "evidence": "pageerror events"
+    }
+  ],
+  "pass": 46,
+  "fail": 0,
+  "observations": 1
+}

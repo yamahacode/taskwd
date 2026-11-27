@@ -1,0 +1,51 @@
+{
+  "application_baseline": "TaskAFDY Studio v5.1.2",
+  "checks": {
+    "historical_backup_rehearsal": {
+      "actual_business_data_owner_approved": false,
+      "backup_restore": {
+        "mismatches": [],
+        "passed": true,
+        "restored_row_count": 7,
+        "restored_table_count": 39
+      },
+      "input_sha256": "182947394adbc32cca2e8fe8f150ed6ce0acef76f82e0c8aff26a8a73c29545b",
+      "input_unchanged": true,
+      "migration": {
+        "integrity": {
+          "issues": [],
+          "ok": true
+        },
+        "migrated_tables": 50,
+        "mismatches": [],
+        "ok": true,
+        "original_rows": 7,
+        "original_tables": 39,
+        "pre_upgrade_snapshot_valid": true,
+        "restore_mismatches": [],
+        "restored_from_pre_upgrade_backup": true
+      },
+      "note": "Source backup checks only; requires owner provenance and sampled record/attachment review.",
+      "status": "PASSED_SAMPLED_TEST"
+    },
+    "local_health": {
+      "backup": {
+        "status": "not_configured"
+      },
+      "note": "Local read-only checks, no production alert delivery or second-device restore.",
+      "status": "attention",
+      "warnings": [
+        "Local operations tables require a version upgrade",
+        "Backup directory not configured; recovery readiness unverified"
+      ]
+    },
+    "native_browser_automation": {
+      "reason": "Use --run-native-browser on intended installed device",
+      "status": "NOT_RUN"
+    }
+  },
+  "closure_status": "OPEN: external human and live-environment approvals required",
+  "production_signoff": false,
+  "scope": "Non-destructive automated checks only; no live Microsoft 365 or security certification",
+  "timestamp_utc": "2026-11-18T22:36:18.386512+00:00"
+}

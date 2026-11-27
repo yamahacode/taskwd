@@ -1,0 +1,106 @@
+{
+  "production_signoff": false,
+  "independent_certification": false,
+  "findings": {
+    "F01": {
+      "status": "OPEN",
+      "decision_recorded": "OPEN",
+      "evidence_file_count": 0,
+      "evidence_receipts": [],
+      "human_authenticity_verified": false
+    },
+    "F02": {
+      "status": "OPEN",
+      "decision_recorded": "OPEN",
+      "evidence_file_count": 0,
+      "evidence_receipts": [],
+      "human_authenticity_verified": false
+    },
+    "F03": {
+      "status": "OPEN",
+      "decision_recorded": "OPEN",
+      "evidence_file_count": 0,
+      "evidence_receipts": [],
+      "human_authenticity_verified": false
+    },
+    "F04": {
+      "status": "OPEN",
+      "decision_recorded": "OPEN",
+      "evidence_file_count": 0,
+      "evidence_receipts": [],
+      "human_authenticity_verified": false
+    },
+    "F05": {
+      "status": "OPEN",
+      "decision_recorded": "OPEN",
+      "evidence_file_count": 0,
+      "evidence_receipts": [],
+      "human_authenticity_verified": false
+    },
+    "F06": {
+      "status": "OPEN",
+      "decision_recorded": "OPEN",
+      "evidence_file_count": 0,
+      "evidence_receipts": [],
+      "human_authenticity_verified": false
+    },
+    "F07": {
+      "status": "OPEN",
+      "decision_recorded": "OPEN",
+      "evidence_file_count": 0,
+      "evidence_receipts": [],
+      "human_authenticity_verified": false
+    },
+    "F08": {
+      "status": "OPEN",
+      "decision_recorded": "OPEN",
+      "evidence_file_count": 0,
+      "evidence_receipts": [],
+      "human_authenticity_verified": false
+    },
+    "F09": {
+      "status": "OPEN",
+      "decision_recorded": "OPEN",
+      "evidence_file_count": 0,
+      "evidence_receipts": [],
+      "human_authenticity_verified": false
+    },
+    "F10": {
+      "status": "OPEN",
+      "decision_recorded": "OPEN",
+      "evidence_file_count": 0,
+      "evidence_receipts": [],
+      "human_authenticity_verified": false
+    },
+    "F11": {
+      "status": "OPEN",
+      "decision_recorded": "OPEN",
+      "evidence_file_count": 0,
+      "evidence_receipts": [],
+      "human_authenticity_verified": false
+    },
+    "F12": {
+      "status": "OPEN",
+      "decision_recorded": "OPEN",
+      "evidence_file_count": 0,
+      "evidence_receipts": [],
+      "human_authenticity_verified": false
+    },
+    "F13": {
+      "status": "OPEN",
+      "decision_recorded": "OPEN",
+      "evidence_file_count": 0,
+      "evidence_receipts": [],
+      "human_authenticity_verified": false
+    },
+    "F14": {
+      "status": "OPEN",
+      "decision_recorded": "OPEN",
+      "evidence_file_count": 0,
+      "evidence_receipts": [],
+      "human_authenticity_verified": false
+    }
+  },
+  "review_ready_count": 0,
+  "notice": "Report checks evidence receipt presence and record completeness; does not validate approval authenticity, assess content or certify the deployment."
+}

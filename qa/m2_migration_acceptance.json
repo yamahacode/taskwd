@@ -1,0 +1,22 @@
+{
+  "result": "PASS",
+  "origin": "synthetic M1 v5.4 database (not real business records)",
+  "baseline_tables": 58,
+  "upgraded_tables": 59,
+  "preserved_row_counts": {
+    "users": 1,
+    "workspaces": 1,
+    "members": 1,
+    "tasks": 1,
+    "process_definitions": 1,
+    "process_versions": 1,
+    "process_instances": 1,
+    "process_step_instances": 1,
+    "process_task_links": 1,
+    "process_events": 2
+  },
+  "backup_restore": "PASS",
+  "integrity": "ok",
+  "foreign_keys": "ok",
+  "migration_repeated": "PASS"
+}

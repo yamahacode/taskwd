@@ -1,0 +1,104 @@
+{
+  "database_rehearsal": {
+    "backup_restore": {
+      "mismatches": [],
+      "passed": true,
+      "restored_row_count": 7,
+      "restored_table_count": 39
+    },
+    "database_acceptance_passed": true,
+    "database_kind": "supplied file; provenance must be verified by operator",
+    "database_path_redacted": true,
+    "independent_security": {
+      "passed": false,
+      "reason": "Requires qualified external assessment"
+    },
+    "installed_browser": {
+      "passed": false,
+      "reason": "Must be run on target device"
+    },
+    "live_sharepoint": {
+      "passed": false,
+      "reason": "Requires authorized tenant and permissions"
+    },
+    "migration": {
+      "integrity": {
+        "issues": [],
+        "ok": true
+      },
+      "migrated_tables": 50,
+      "mismatches": [],
+      "ok": true,
+      "original_rows": 7,
+      "original_tables": 39,
+      "pre_upgrade_snapshot_valid": true,
+      "restore_mismatches": [],
+      "restored_from_pre_upgrade_backup": true
+    },
+    "production_signoff": false,
+    "source_sha256": "182947394adbc32cca2e8fe8f150ed6ce0acef76f82e0c8aff26a8a73c29545b",
+    "source_unchanged": true
+  },
+  "example_only": "Synthetic fixture from source package; not the user's historical database.",
+  "gates": {
+    "actual_database": {
+      "reason": "Rehearsal passed; owner must verify backup provenance and historical business samples",
+      "state": "awaiting_owner_review"
+    },
+    "backup_restoration": {
+      "reason": "Temporary restore passed; separate-device encrypted backup recovery remains unverified",
+      "state": "awaiting_device_restore"
+    },
+    "independent_security": {
+      "reason": "Independent assessor sign-off is not available",
+      "state": "blocked"
+    },
+    "installed_browser": {
+      "reason": "Native target-device browser evidence unavailable",
+      "state": "blocked"
+    },
+    "live_microsoft_365": {
+      "reason": "No authorized tenant round-trip evidence",
+      "state": "blocked"
+    },
+    "operational_monitoring": {
+      "reason": "Local monitoring reports warnings; see local_monitoring",
+      "state": "needs_attention"
+    }
+  },
+  "historical_inventory": {
+    "attachment_length_mismatches": 0,
+    "counts": {
+      "form_submissions": 0,
+      "form_uploads": 0,
+      "forms": 1,
+      "invoices": 0,
+      "tasks": 1,
+      "workflow_runs": 0,
+      "workflow_versions": 0,
+      "workflows": 0,
+      "workspaces": 1
+    },
+    "note": "Counts only; compare business samples manually before signing off."
+  },
+  "local_monitoring": {
+    "backup": {
+      "status": "not_configured"
+    },
+    "database_integrity": true,
+    "local_operations": {
+      "status": "schema_upgrade_required"
+    },
+    "scope": "Local read-only health and backup inspection; remote services are not tested.",
+    "status": "attention",
+    "warnings": [
+      "Local operations tables require a version upgrade",
+      "Backup directory not configured; recovery readiness unverified"
+    ]
+  },
+  "next_action": "Review gate states and collect real-environment evidence; do not deploy to production based on this report alone.",
+  "production_signoff": false,
+  "remaining_gates": 6,
+  "scope": "Automated closure preparation, not a production certificate",
+  "version": "5.1.1"
+}

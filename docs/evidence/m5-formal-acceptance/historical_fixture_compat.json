@@ -1,0 +1,137 @@
+{
+  "scope": "synthetic repository fixtures only; real historical data NOT available",
+  "fixtures": {
+    "legacy_v43.sqlite3": {
+      "source_sha256": "787830e689f9632bc16da4ae6fbf1d35d620492215173567ac31c37da3b69756",
+      "source_counts": {
+        "tasks": 1,
+        "forms": 0,
+        "data_collections": null,
+        "data_records": null,
+        "workflows": 0,
+        "form_submissions": 0,
+        "projects": 0,
+        "clients": 0,
+        "invoices": 0,
+        "events": 0,
+        "members": 1,
+        "first_task_title": "Legacy task",
+        "user_id": 1
+      },
+      "api_after_migration": {
+        "tasks": {
+          "status": 200,
+          "count": 1,
+          "ok_flag": null
+        },
+        "work_items": {
+          "status": 200,
+          "count": 0,
+          "ok_flag": null
+        },
+        "forms": {
+          "status": 200,
+          "count": 0,
+          "ok_flag": null
+        },
+        "data_collections": {
+          "status": 200,
+          "count": 0,
+          "ok_flag": null
+        },
+        "workflows": {
+          "status": 200,
+          "count": 0,
+          "ok_flag": null
+        },
+        "activity": {
+          "status": 200,
+          "count": 0,
+          "ok_flag": null
+        },
+        "audit_integrity": {
+          "status": 200,
+          "count": null,
+          "ok_flag": true
+        },
+        "members": {
+          "status": 200,
+          "count": 1,
+          "ok_flag": null
+        }
+      },
+      "apollo_ui_lists_historical_task": "Legacy task",
+      "source_sha256_after": "787830e689f9632bc16da4ae6fbf1d35d620492215173567ac31c37da3b69756",
+      "source_unchanged": true
+    },
+    "legacy_v49_sample.sqlite3": {
+      "source_sha256": "182947394adbc32cca2e8fe8f150ed6ce0acef76f82e0c8aff26a8a73c29545b",
+      "source_counts": {
+        "tasks": 1,
+        "forms": 1,
+        "data_collections": 1,
+        "data_records": 1,
+        "workflows": 0,
+        "form_submissions": 0,
+        "projects": 0,
+        "clients": 0,
+        "invoices": 0,
+        "events": 0,
+        "members": 1,
+        "first_task_title": "Keep this task",
+        "user_id": 1
+      },
+      "api_after_migration": {
+        "tasks": {
+          "status": 200,
+          "count": 1,
+          "ok_flag": null
+        },
+        "work_items": {
+          "status": 200,
+          "count": 0,
+          "ok_flag": null
+        },
+        "forms": {
+          "status": 200,
+          "count": 1,
+          "ok_flag": null
+        },
+        "data_collections": {
+          "status": 200,
+          "count": 1,
+          "ok_flag": null
+        },
+        "workflows": {
+          "status": 200,
+          "count": 0,
+          "ok_flag": null
+        },
+        "activity": {
+          "status": 200,
+          "count": 0,
+          "ok_flag": null
+        },
+        "audit_integrity": {
+          "status": 200,
+          "count": null,
+          "ok_flag": true
+        },
+        "members": {
+          "status": 200,
+          "count": 1,
+          "ok_flag": null
+        }
+      },
+      "data_records_read": {
+        "status": 200,
+        "count": 1
+      },
+      "apollo_ui_lists_historical_task": "Keep this task",
+      "source_sha256_after": "182947394adbc32cca2e8fe8f150ed6ce0acef76f82e0c8aff26a8a73c29545b",
+      "source_unchanged": true
+    }
+  },
+  "failures": [],
+  "real_historical_dataset_available": false
+}

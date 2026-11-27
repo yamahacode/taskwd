@@ -1,0 +1,1512 @@
+{
+  "version": "5.4",
+  "status": "STAGING_NOT_PRODUCTION_AUTHORIZED",
+  "created_on": "2026-11-19",
+  "files": [
+    {
+      "path": ".gitignore",
+      "sha256": "6dac580414d095270b6102a41c205115711797c7156918226e260cb41f9a6cd7",
+      "size": 72
+    },
+    {
+      "path": "ACCEPTANCE_CHECKLIST.md",
+      "sha256": "563d15e3dd397c7c6ea96857398f75581f74a592ed358d478473139518354d07",
+      "size": 1885
+    },
+    {
+      "path": "ADVANCED_DATA_FORMS_GUIDE.md",
+      "sha256": "ff95969f051861a89facf12298f4e830796575b0cb5b445f5aabe2c3cf597c44",
+      "size": 4937
+    },
+    {
+      "path": "ALIGNMENT_AUDIT_V5_2_2.md",
+      "sha256": "e66d49f892a2da306207b02600ad034a2135f0694c9f1e2fdc9a37a4ec6d960c",
+      "size": 4206
+    },
+    {
+      "path": "APOLLO_SOURCE_GATE.md",
+      "sha256": "a33e488796629fb1d2a93d7a690e3d791ed29cb55cdcd9124ebd08195d90dd96",
+      "size": 3000
+    },
+    {
+      "path": "APOLLO_VERIFIED_REVIEW.md",
+      "sha256": "f02486faec847e84459e4f8adc2c1bf1a92d0fd5302156e98e0661d49a05ee48",
+      "size": 2177
+    },
+    {
+      "path": "APP_USER_MANUAL.md",
+      "sha256": "f67e30df6a2ed429b9f0b173d06c89b5e3df848a13f1429a79e833e9d9c6a28f",
+      "size": 7184
+    },
+    {
+      "path": "BACKUPS.md",
+      "sha256": "22e2e80b5aaf3bb063cc75efc6fd64ff1069f0057fbc415365e2bfc59ad02653",
+      "size": 2216
+    },
+    {
+      "path": "CHANGELOG.md",
+      "sha256": "fff25f6b2da66b46a390185d29af3fd55b0a7ea5bde7c3c8e61edfaccbd8f062",
+      "size": 12191
+    },
+    {
+      "path": "CLOSURE_PLAN_EXECUTION.md",
+      "sha256": "84ffb54578cad57db9b42c5dd32ca3bc2b02c7e36bd4612ebcc2a317a638fc15",
+      "size": 7581
+    },
+    {
+      "path": "CLOSURE_REPORT_SAMPLE.json",
+      "sha256": "e6b02d85bb0d388a7a1dc93941b80ab1770bc6bddecd4c60e4ec6fe923f936d0",
+      "size": 3295
+    },
+    {
+      "path": "COMPACT_UI_GUIDE.md",
+      "sha256": "aaecf2558807ae25f0c9c49720bf6e0942b13eb3895e24e0c70ddc5001c816cb",
+      "size": 1379
+    },
+    {
+      "path": "CONSOLIDATION_PROVENANCE.json",
+      "sha256": "b88a46ede9e2a92597147d5718d89d4e4a73cbe664eb5bcd9c05c8f58404c3c1",
+      "size": 6380
+    },
+    {
+      "path": "CONSOLIDATION_V5_3.md",
+      "sha256": "b98514d262fdfe7ec4c3c26a147d53a078a24bbf7bd3789f9fe57a652c091174",
+      "size": 2529
+    },
+    {
+      "path": "DATABASE_INSTALL_BACKUP_GUIDE.md",
+      "sha256": "ea41c4e3fbf7cd44acc0fb2abbe9902b862d6aae69a117a445c675cfdb78ac79",
+      "size": 12416
+    },
+    {
+      "path": "DESIGN_SYSTEM_ACCEPTANCE.md",
+      "sha256": "1d9820854af1fe8200f097eb7fa1d6962eac7eb5281f8cbaedbf5ef0bf280305",
+      "size": 1586
+    },
+    {
+      "path": "Dockerfile",
+      "sha256": "4c9c544c86c557297d5fe4377de78acdc06eed7004e96a9e4066147bbda15e19",
+      "size": 520
+    },
+    {
+      "path": "F05_F06_STATUS.json",
+      "sha256": "61fef776a2dd7a556d61f7678844e7c688b6ec1a2be99475b061fa617e52d24f",
+      "size": 752
+    },
+    {
+      "path": "FORM_CONNECTIONS.md",
+      "sha256": "222561ac7aa469db7bf9e6df25f7b3992bb02063bc8e5741f23fb475a5d87ea3",
+      "size": 2418
+    },
+    {
+      "path": "FORM_SUBMISSION_SYNC_GUIDE.md",
+      "sha256": "3a4a00bf68246fb3acf65bf8472e1502589d04f92020a416db66091d8883efb6",
+      "size": 2892
+    },
+    {
+      "path": "FULL_APP_AUDIT_V5_1_2.md",
+      "sha256": "df734de15f79a974b7673c02aa4554cfff7253d52df4f3bebcd373a7f7fbb46c",
+      "size": 11832
+    },
+    {
+      "path": "GOOGLE_PLAY_PREP.md",
+      "sha256": "b30801cbb1737e6fae611f04b97ac747c88dd36173408308b8738232005d4605",
+      "size": 1841
+    },
+    {
+      "path": "HISTORICAL_DATABASE_ACCEPTANCE.md",
+      "sha256": "29a60ab443fb595b3d8608de583c4a87a3f1db31332e0a8b8dd30a0e892d1bc0",
+      "size": 4499
+    },
+    {
+      "path": "INTERNAL_FORMS.md",
+      "sha256": "4914de7fb15ed5a582b86c88734de1c9e80e9579d3ae1e967ba5e07731ff9e65",
+      "size": 6577
+    },
+    {
+      "path": "LIVE_ACCEPTANCE_V5_0.md",
+      "sha256": "83ce0acdf0ed4d82c2b7c045747189d16e1f69613979fff51e0b39613fb4abbf",
+      "size": 2181
+    },
+    {
+      "path": "LOCAL_DESIGN_SYSTEM.md",
+      "sha256": "89b9612ec65a9a0ab4e8e32b4e10740c12796e84b2b9c444cd9ac895e970cbce",
+      "size": 3952
+    },
+    {
+      "path": "M365_AUTH_SETUP_V5_2.md",
+      "sha256": "5e8017d09079b8553052361fb07f7b585b5327cbfec6e77301b44519cdf53255",
+      "size": 7414
+    },
+    {
+      "path": "M365_LIVE_ACCEPTANCE_V5_2.md",
+      "sha256": "07737708a91fc7c44f8bb758d8d56151ee9155822d90b10c7655413d51ae09b7",
+      "size": 3319
+    },
+    {
+      "path": "OFFLINE_OPERATION_GUIDE.md",
+      "sha256": "8169d051be162294b545a12a385955d89c3a5b52a376a08542a2c063e183a64a",
+      "size": 3713
+    },
+    {
+      "path": "PAGE_FLOWS.md",
+      "sha256": "197d57bbf13566cbcb91c8054279a6d5760cace65d34a40a5ba152150663906c",
+      "size": 2321
+    },
+    {
+      "path": "PRODUCTION_ACCEPTANCE_V5_1.md",
+      "sha256": "52dc5b8296cd7de9faa2e5971a5e01270ded1f9da21d64d958bf57c4031bfd41",
+      "size": 3586
+    },
+    {
+      "path": "QA_OFFLINE_V471.md",
+      "sha256": "3bb54f84609d01494c505527a6338d878f1ee09cb35edd82ead9cf42e9740a59",
+      "size": 2799
+    },
+    {
+      "path": "QA_REPORT.md",
+      "sha256": "98516c70ba4ef583ec124f6e34546d190d4bb40969b2c04e3895fc710b90210d",
+      "size": 143
+    },
+    {
+      "path": "QA_V4_4.md",
+      "sha256": "ec8c52ecbc4890daf51e2567e71399aac39aa068cba9911ed3e9ab71627e6b66",
+      "size": 1480
+    },
+    {
+      "path": "QA_V4_6.md",
+      "sha256": "72deaa2243011ccaf3b65fafa5fa73d463a0aebcabb584c88b334ab9741adb05",
+      "size": 1530
+    },
+    {
+      "path": "QA_V4_7.md",
+      "sha256": "f983a6644cb4b2ce5c70e84a62651df350bf3b795932db1faa0ad95bb76688ea",
+      "size": 1699
+    },
+    {
+      "path": "QA_V4_8.md",
+      "sha256": "06bd0ebb6db387c6555dcf7647188455870077ed8b0bfb6fc0ce6418a6feb3b9",
+      "size": 1404
+    },
+    {
+      "path": "QA_V4_8_1.md",
+      "sha256": "e93da5101d88ba66481d66cd4eb6cb4441aa7efa884fd55ddd46e0c978d1ce61",
+      "size": 3333
+    },
+    {
+      "path": "QA_V4_9.md",
+      "sha256": "8c6351b8c4aa5804366dc4d63f31575c5039cc7a507157fb7f463c0264c45495",
+      "size": 2933
+    },
+    {
+      "path": "QA_V5_0.md",
+      "sha256": "0c37290b35d6ee651cd08dce5b6ca5a27488cb2c8567028d81ab1e83bc91287b",
+      "size": 2100
+    },
+    {
+      "path": "QA_V5_1.md",
+      "sha256": "3c6652c2dec8494227b86c77a9e1ab1021cf85e6627cd6ef502526145b53bb89",
+      "size": 3311
+    },
+    {
+      "path": "QA_V5_1_1.md",
+      "sha256": "f0fb3dffd17882fa4107bdab6c47424d3a8374058ca39b552cccfcf3cc7fbb95",
+      "size": 3413
+    },
+    {
+      "path": "QA_V5_1_2.md",
+      "sha256": "80845669830171ca0e398e6280f55dc898b54f5973ac58c5fcffc5529955cd5b",
+      "size": 3272
+    },
+    {
+      "path": "QA_V5_2.md",
+      "sha256": "6ec2f7a4a5101ac8bb3149f122f6c3dc26aa1c386c97e42dc8c81c1af453d504",
+      "size": 2111
+    },
+    {
+      "path": "QA_V5_2_1.md",
+      "sha256": "7cfaa77d75b6889bdb7965fd9bd7ea3e0ffa454bc7cd3e83a1c08722bace6531",
+      "size": 1290
+    },
+    {
+      "path": "QA_V5_2_2.md",
+      "sha256": "b2fd7bc3a96f3a5f092b57b3e0154c836845b8655d385515ce809700ab0813e5",
+      "size": 2457
+    },
+    {
+      "path": "QA_V5_3.md",
+      "sha256": "84c652f9a417d0e599f63a169c933bb5230b3e25bca91caa816d7c07abcd8094",
+      "size": 2870
+    },
+    {
+      "path": "QA_V5_4.md",
+      "sha256": "99965e422a41df67085bd0c3743a5a6d5b6aa50d125e728310142f898c03a926",
+      "size": 2927
+    },
+    {
+      "path": "QA_v4.1.md",
+      "sha256": "b6a1872e86ec8cf608e9176e64b4164d11478d41327bdba1a65e2738313dcb59",
+      "size": 1739
+    },
+    {
+      "path": "QUICK_START.md",
+      "sha256": "f65730ad1e66cc2536c076945678500dc63388793bdb50e0c316daabdeeaa9f1",
+      "size": 2236
+    },
+    {
+      "path": "README.md",
+      "sha256": "9062df9abf2e8de5172c077523639ba4d69ea3fce43214a3c37bfb4d12327c4e",
+      "size": 13986
+    },
+    {
+      "path": "RELEASE_QA_v4.md",
+      "sha256": "8693f1da41ebc396a841c2b0e398f24e36fb63c51d8250be82a3248924505d8e",
+      "size": 6114
+    },
+    {
+      "path": "RELEASE_V5_4.md",
+      "sha256": "93e1f5d172a7beaba3144039b557c6f791020b71a9403e59a51ca24bc403a5c6",
+      "size": 4752
+    },
+    {
+      "path": "SECURITY_AND_PWA.md",
+      "sha256": "d77dff05348416a1445859f4565984939a1d82f89e9937cd8a35d1c1768d45ce",
+      "size": 3999
+    },
+    {
+      "path": "SECURITY_REVIEW_SCOPE.md",
+      "sha256": "9f5796c05ce8ef9db05aaf806ca0aa95f0b5cb8ffe6f661907062115558a7d09",
+      "size": 2412
+    },
+    {
+      "path": "SMTP_SETUP.md",
+      "sha256": "9330683d40296974f2d628b000a2d803b89584138d410f5944d4d8c6b9f4c717",
+      "size": 2658
+    },
+    {
+      "path": "Start TaskAFDY.command",
+      "sha256": "8f470663ed5f7ac89ecffbcf1aec5e7187a548a44a34c0010dcceb741f18ea2b",
+      "size": 62
+    },
+    {
+      "path": "UI_REDESIGN.md",
+      "sha256": "a8a5d1bb33520f2dfbeef73151dc4c8d101025d25e2146946ea2a6e92a89e3ee",
+      "size": 4502
+    },
+    {
+      "path": "UX_AUDIT_v4.1.md",
+      "sha256": "f31a78be375d9f90bc963b2831b1b669461418cd72a6c4398a81db453a428de5",
+      "size": 7142
+    },
+    {
+      "path": "UX_E2E_REVIEW.md",
+      "sha256": "063aa44c5ced68e013bc9b1dae061a6216eac96db6583e9fc4f1d6e6c2ed3ffb",
+      "size": 10537
+    },
+    {
+      "path": "V4_2_RELEASE_NOTES.md",
+      "sha256": "da1db151f353dd816406767df2697fdc796182921b7549042134deae99051fed",
+      "size": 3236
+    },
+    {
+      "path": "V4_3_RELEASE_NOTES.md",
+      "sha256": "1d632914d9d46e6d0cff4c475018cfab3a3db05ec6d4696aa2c94ab2fffeb5b0",
+      "size": 4479
+    },
+    {
+      "path": "V4_4_RELEASE_NOTES.md",
+      "sha256": "cba14163c3bf73e40b784cba88261b3feb9de83bf06f8a5b15670d8d98e3e5ca",
+      "size": 7964
+    },
+    {
+      "path": "V4_5_RELEASE_NOTES.md",
+      "sha256": "d77ad62c35bea49f53dbfffcfcb34453c49ac614882ed3148dc7a8524bc2e720",
+      "size": 2687
+    },
+    {
+      "path": "V4_6_RELEASE_NOTES.md",
+      "sha256": "c3713f610b584d3add425142a8558fb07cda8e74f87d0784f64533f9c8afac6f",
+      "size": 2396
+    },
+    {
+      "path": "V4_7_1_RELEASE_NOTES.md",
+      "sha256": "2758d828ca464c6b031f8e3ca953093760c8ea9e52c91422b884bd46cbcbb5ef",
+      "size": 819
+    },
+    {
+      "path": "V4_7_RELEASE_NOTES.md",
+      "sha256": "061ec06de567197be82a3536c9b18eb5f073d15e815ec79dd1861c8562bedfbb",
+      "size": 6866
+    },
+    {
+      "path": "V4_8_1_RELEASE_NOTES.md",
+      "sha256": "6f1d4677eda51e02d4f17cd49168061eca4de6fef9c60865940d31fac8be7e96",
+      "size": 1053
+    },
+    {
+      "path": "V4_8_RELEASE_NOTES.md",
+      "sha256": "2c03a85a2eb0742cc8056fca318c56c1980a7789c2a0879b5157586c2942f80c",
+      "size": 5188
+    },
+    {
+      "path": "V4_9_RELEASE_NOTES.md",
+      "sha256": "532aec01ae2fcf8018d9f6aeff1153339f5ab73e0104882a909e3411c62696cf",
+      "size": 2466
+    },
+    {
+      "path": "V5_0_RELEASE_NOTES.md",
+      "sha256": "972ffbc5bf8550cb3f66ddb8b1fb0d93bcfd4e0896628f743ab1863e4e1153cf",
+      "size": 4131
+    },
+    {
+      "path": "V5_1_1_RELEASE_NOTES.md",
+      "sha256": "3cd1792418e91b78907bd2142a17055f8fd2437f56d1487b4c5a924e87d7b846",
+      "size": 3208
+    },
+    {
+      "path": "V5_1_2_RELEASE_NOTES.md",
+      "sha256": "9702e7b0873db80c8fc020cfad8875840b1edcf5a785464f403c96b17aa870c5",
+      "size": 1508
+    },
+    {
+      "path": "V5_1_RELEASE_NOTES.md",
+      "sha256": "ba6fb4eb8ef7ad14581621b48620803cd78a5d1267c49dce15b826f3888ad44f",
+      "size": 3969
+    },
+    {
+      "path": "V5_2_1_RELEASE_NOTES.md",
+      "sha256": "1482ecdcc3b972b1ff2ed9a0e97a7db4cc09f5f2b426f3dec6903c7eec853cda",
+      "size": 1218
+    },
+    {
+      "path": "V5_2_2_RELEASE_NOTES.md",
+      "sha256": "5ae5b2418f5c95efc817ed3a8fe9f632725256dc628fafc891323838fcfee659",
+      "size": 747
+    },
+    {
+      "path": "V5_2_FULL_APP_AUDIT.md",
+      "sha256": "51bfbac8e21a6a5c054398a59062e580cfade0191da190b2b120ac8e798ff905",
+      "size": 11743
+    },
+    {
+      "path": "V5_2_RELEASE_NOTES.md",
+      "sha256": "044e72c9f2948845507fa66b5ee838fb616515a4104d54fc2d5a157c8b6bfa5d",
+      "size": 918
+    },
+    {
+      "path": "WEBHOOK_SETUP.md",
+      "sha256": "eb12434762fd6dd8273b855fa4610d93c577f93bd3af231d2bc51afc0cef7127",
+      "size": 5140
+    },
+    {
+      "path": "WORKFLOW_BUILDER_REVIEW.md",
+      "sha256": "ef58ac235be5f4c3d6b961cc475d962e76210b3542faf133f593639fdd960d6f",
+      "size": 4909
+    },
+    {
+      "path": "WORKFLOW_ENGINE.md",
+      "sha256": "5492ae82ee5630ef67daf32591a28587588572cd4a59840a1f8e423064278bee",
+      "size": 6367
+    },
+    {
+      "path": "acceptance_v51.py",
+      "sha256": "4667b1f12dc37147a5de80be65face2f665ea103fa86f81729400485b8d3c6c2",
+      "size": 3589
+    },
+    {
+      "path": "audit_integrity.py",
+      "sha256": "3480e80e225a0dbda81a761dd653dc304c01a45aca0e6ee8e0183dff76c1e7a7",
+      "size": 3167
+    },
+    {
+      "path": "backup-mac-linux.sh",
+      "sha256": "4fbdb38ce6293c8c20d6e62c7e82a835d70ad6a40189ad728290b6b1a50cbb00",
+      "size": 70
+    },
+    {
+      "path": "backup-windows.bat",
+      "sha256": "2397fa0ad907d46568726ae28cb6a930742210f39e17c1540f52cc0611999fc6",
+      "size": 144
+    },
+    {
+      "path": "backup_local.py",
+      "sha256": "cf6c9af51de09991c71a07ea06a717a437a9d1b58d50709b2459a3703f52bff6",
+      "size": 708
+    },
+    {
+      "path": "closure_verify.py",
+      "sha256": "64fa96fcbcc2f89b4c76b4ac2f00365d3052048fc5bc43f47dc7a1081fe8f775",
+      "size": 9025
+    },
+    {
+      "path": "compose.yaml",
+      "sha256": "6d4ba60d30a6a4529662977250d8ea21489e080dde206e66535379db568a86c2",
+      "size": 142
+    },
+    {
+      "path": "data/.gitkeep",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "size": 0
+    },
+    {
+      "path": "data_setup.py",
+      "sha256": "ffac99b9b409185b5ade1201c94d86ed8c7e9cb4014b21eb34cf50d57f743f4a",
+      "size": 23304
+    },
+    {
+      "path": "durable_queue.py",
+      "sha256": "978dc4dbd2e02235517c2456b8353e51cfe65234712dbf0ff7c869b435a703d7",
+      "size": 10619
+    },
+    {
+      "path": "excel_export.py",
+      "sha256": "9c530f01451cdd42ea1570c7d86e7c400d282f32156bfb8048797ea633be469d",
+      "size": 3202
+    },
+    {
+      "path": "external_integrations.py",
+      "sha256": "30a716b8de6b425f3659b6dccd5d38fefcde5be20e8bf04dc04802735cfe5467",
+      "size": 26833
+    },
+    {
+      "path": "form_connections.py",
+      "sha256": "618b831d1a1c619a35b4ad26fde89c458873ff070783cd8411a29ddc9165d2d0",
+      "size": 18649
+    },
+    {
+      "path": "form_lifecycle.py",
+      "sha256": "2f25cdc1aeaafd9046279333f6d8b2a49d8f992c973d8d5723da83a572229b9e",
+      "size": 8303
+    },
+    {
+      "path": "forms_engine.py",
+      "sha256": "29116f6551a3be6c7ea5ab45fc47d2d65e54eee8e7801711c08d7ced240b9ee0",
+      "size": 22587
+    },
+    {
+      "path": "incoming_webhooks.py",
+      "sha256": "82edeb51d235ce1781cb1fddb0acc0a0eed83d97bc4cbeb2f2fcf70400a6452a",
+      "size": 8672
+    },
+    {
+      "path": "launch.py",
+      "sha256": "449c9e65854dc305abfc876b37fd21ca413fd2879223422d556f1da41d697116",
+      "size": 1453
+    },
+    {
+      "path": "m365_auth.py",
+      "sha256": "6b2c707d5eefb524b61c57143e044b3d665bbc23f224752cef89f32eaf0bc5a0",
+      "size": 14266
+    },
+    {
+      "path": "m365_connector.py",
+      "sha256": "c607e088cb444aeab3be89c308c9a3afba58fbc7b3c7739d5e9fd65c10b87a96",
+      "size": 9234
+    },
+    {
+      "path": "m365_form_mirrors.py",
+      "sha256": "2da148b27d0cb30918f167e7d9a94ae64915f8871e08cb3b0b8bd4963e379fa5",
+      "size": 21547
+    },
+    {
+      "path": "m365_live_probe.py",
+      "sha256": "6a38fab2d414ec9d2a613c8a8c073cde4568ba4c934e88548bfeb00762ee1ef3",
+      "size": 3836
+    },
+    {
+      "path": "m365_mirrors.py",
+      "sha256": "084b3c365dfd07e3ea5bea0252d6125281a3a7ea86db73119d18ea1ad45d460d",
+      "size": 19082
+    },
+    {
+      "path": "manage.py",
+      "sha256": "50e39ca53d0fe6ef812a7221500f94d4bc411ebe0d2ac297887a6c464bc10c28",
+      "size": 5517
+    },
+    {
+      "path": "ops_health.py",
+      "sha256": "30339c0729910b37b00bcf1ae1ff97e4cf63aefb9598bcaf6276864fa57ad7ce",
+      "size": 2626
+    },
+    {
+      "path": "ops_monitor.py",
+      "sha256": "2a29129eaeb6a27d6be62631659c580d8d18fda8b936aae0c80777915b9a9804",
+      "size": 5876
+    },
+    {
+      "path": "previews/TaskAFDY-v4.1-Polished-admin-Mobile.png",
+      "sha256": "899d77b4338165cd1e2a18b801dd412334849340917a7385c01f8d3666db22c8",
+      "size": 36148
+    },
+    {
+      "path": "previews/TaskAFDY-v4.1-Polished-formbuilder-Mobile.png",
+      "sha256": "1814f8f224b96ad907ed5e2cdf1194efbe699dd88ead00044a932085603837b4",
+      "size": 36912
+    },
+    {
+      "path": "previews/TaskAFDY-v4.1-Polished-invoices-Mobile.png",
+      "sha256": "25479f3bb9e3afb125c700917f7386479693e7e6f20519c76621c890349d9c73",
+      "size": 21613
+    },
+    {
+      "path": "previews/TaskAFDY-v4.1-Polished-overview-Mobile.png",
+      "sha256": "c0df70094dcdc34d2441a6377908962e28564962bc52d7446bbadb762ae35cbc",
+      "size": 54139
+    },
+    {
+      "path": "previews/TaskAFDY-v4.1-Polished-tasks-Mobile.png",
+      "sha256": "9c7d5d96ce90ce2e5535584d923750e350896c0944076461bf4f0036e5585c3e",
+      "size": 45461
+    },
+    {
+      "path": "previews/TaskAFDY-v4.1-Polished-workboard-Mobile.png",
+      "sha256": "994ae037eef6ce33ae7fcb007ff98f44ccdbd8dbaa67e9782dfbcf6ace939209",
+      "size": 43539
+    },
+    {
+      "path": "previews/TaskAFDY-v4.1-Polished-workflows-Mobile.png",
+      "sha256": "c00c417d0f50be67081df1c76e21f42f520c0258983f8d2bbacc939c7366d656",
+      "size": 40339
+    },
+    {
+      "path": "previews/TaskAFDY-v4.1-Polished-workitems-Mobile.png",
+      "sha256": "c98463397897895205dab586b2f91f365cd414cb97052b57d1b326cce8c987bd",
+      "size": 36300
+    },
+    {
+      "path": "previews/TaskAFDY-v4.1-UX-Admin-Flows.png",
+      "sha256": "182274adee00ed073bf41cd0eb389c6828088fe886e35284509ae26346c2e54f",
+      "size": 152483
+    },
+    {
+      "path": "previews/TaskAFDY-v4.1-UX-Primary-Flows.png",
+      "sha256": "4be2faffd22ee3a3f034fc8d2d18ffc9d8a5d2a85f6580d22d59151bdd6bcd5d",
+      "size": 198502
+    },
+    {
+      "path": "previews/alignment_phone_search_v522.png",
+      "sha256": "140a056c948906b0500adc00f35886f0a9ba56a370d2699e742056cd80468944",
+      "size": 29826
+    },
+    {
+      "path": "previews/before-v4/v4-My-Tasks-Mobile.png",
+      "sha256": "e68b9568709ae5b8430870982d444fc7651cdf6c0212a3b70c2bf16d0db7f43e",
+      "size": 41743
+    },
+    {
+      "path": "previews/before-v4/v4-Overview-Desktop.png",
+      "sha256": "97448c85b53345dda9c38f7812c8ecbe2b179eae75f0feba7fb209d8a7308621",
+      "size": 178004
+    },
+    {
+      "path": "previews/before-v4/v4-Team-Mobile.png",
+      "sha256": "a5133eb1b14e6321921825ee5ca5f4256257e2f85bebda844a13fbd90881f18d",
+      "size": 50831
+    },
+    {
+      "path": "previews/before-v4/v4-Unified-Workflow-Desktop.png",
+      "sha256": "69f73e99b575176562d94533bbb603275a06b02393b0163dfaec66d53c96ed28",
+      "size": 163534
+    },
+    {
+      "path": "previews/before-v4/v4-Unified-Workflow-Mobile.png",
+      "sha256": "921a654ae1a528905793ce0e75cbe4e0d2151fa4cdae339466ecf11d1a9b054b",
+      "size": 53834
+    },
+    {
+      "path": "previews/blue/README.txt",
+      "sha256": "19f4052ed6036707e6275978a0e97fc9800c2dca7c35445eb26644e40b06f4e0",
+      "size": 743
+    },
+    {
+      "path": "previews/blue/dark-mode.png",
+      "sha256": "ba511f405cc7c450fa86bc25c45d589222312e2a33ea2298f81aec64d3ee5079",
+      "size": 298997
+    },
+    {
+      "path": "previews/blue/invoices.png",
+      "sha256": "e1631d42500fd55f38a3b97fb0e87331e3e6c99322455c93bf6e4e463b73cda8",
+      "size": 88441
+    },
+    {
+      "path": "previews/blue/mobile.png",
+      "sha256": "c2544380c0b015ec6d14ac5ac90d8f2224c1d87f1c81210053366bf317e17aef",
+      "size": 49730
+    },
+    {
+      "path": "previews/blue/my-tasks.png",
+      "sha256": "95c9571a11a18b3b5be9dfb6d736fe1fc4d51dfc93737b31b881eef617cab299",
+      "size": 147689
+    },
+    {
+      "path": "previews/blue/overview.png",
+      "sha256": "b4c4d1e8b040e479067939c48d967f3dd09d702424df50a1a9a719e6c6b4f133",
+      "size": 296942
+    },
+    {
+      "path": "previews/blue/sign-in.png",
+      "sha256": "a07a2e3228b365b16da9e06809799b31c49653a02dbe1f8c72fcd720f6e048e5",
+      "size": 455661
+    },
+    {
+      "path": "previews/blue/work-item-board.png",
+      "sha256": "dc526e4712d5323eccfde87190a6e62b72f4c87f3e5f5f76485f51af0c90bebd",
+      "size": 99140
+    },
+    {
+      "path": "previews/blue/work-item-detail.png",
+      "sha256": "79651987d102484c91b06eef8fb42b43f5416f0abeb398deba2c370d808b01ee",
+      "size": 126452
+    },
+    {
+      "path": "previews/blue/work-items.png",
+      "sha256": "d3b9f814d3afb25cdaab7f84e06df9f87b8fd388e4fe3748be5f645eee1cb2d7",
+      "size": 104843
+    },
+    {
+      "path": "previews/design_system_v52_dashboard.png",
+      "sha256": "c9edaaba2b8ecf6c3b062be4861bcc008e133dda98ce60789227d64f27b9fec3",
+      "size": 156910
+    },
+    {
+      "path": "previews/v2/README.txt",
+      "sha256": "41fbe58ea0f20765c9feea8018c7645734a75580b1ff78744f774e5fa1fbce94",
+      "size": 154
+    },
+    {
+      "path": "previews/v2/board.png",
+      "sha256": "f973528f19e6781a4b841bd357b43874bc70d2e5dce51ebe3f50f56bafacd52e",
+      "size": 128912
+    },
+    {
+      "path": "previews/v2/desktop.png",
+      "sha256": "5e1b0429492f871fc28413bd75840657611be9b40130e1f90872a5b9e45b17f8",
+      "size": 320251
+    },
+    {
+      "path": "previews/v2/invoices.png",
+      "sha256": "ecf7122c2cab96ad5dbe5751b6f046590913b505d81540204e235dd2153a1b54",
+      "size": 97737
+    },
+    {
+      "path": "previews/v2/mobile.png",
+      "sha256": "01aa47d79c090eeb75a2cd08694e5a79ce6054ad816622a26dce9211593e4d92",
+      "size": 119331
+    },
+    {
+      "path": "previews/v3.2/README.txt",
+      "sha256": "a48cbe7e06ca8c713f98fdf4850f0216221233522c542d1e9bcbf6fa1f86196f",
+      "size": 740
+    },
+    {
+      "path": "previews/v3.2/create-work-item.png",
+      "sha256": "264c7bcc4122aa94f73af67d9c66d381b7a5bd3132ec85c5464be798bfd08ee5",
+      "size": 121037
+    },
+    {
+      "path": "previews/v3.2/dark-mode.png",
+      "sha256": "7172e045a8730df4cde88f9bb57a3ccc6f521de5ca746a8b4d34967b5ea926a6",
+      "size": 314020
+    },
+    {
+      "path": "previews/v3.2/invoices.png",
+      "sha256": "7e4c5e9e99cdca1d40995cd09ec334e5590293567bbfa7ed227ce9feda53149f",
+      "size": 100988
+    },
+    {
+      "path": "previews/v3.2/mobile-board.png",
+      "sha256": "fb805dbd011d3e9778087a489d5671ee1aa193e04ceed4217d44a00c6bf76276",
+      "size": 53827
+    },
+    {
+      "path": "previews/v3.2/mobile-overview.png",
+      "sha256": "8b38f505a731a287e85b8ff661f898ea1d3e744ec27b47fea328c25c3d257c03",
+      "size": 134365
+    },
+    {
+      "path": "previews/v3.2/my-tasks.png",
+      "sha256": "dcd4314deb3f950cf0a92d5a97345562dd1d552e158b20419077a56669c95de8",
+      "size": 143129
+    },
+    {
+      "path": "previews/v3.2/overview.png",
+      "sha256": "59faed1ab796134b8ba9949852b61ed4543ee3b8101eb3223af307a1b9e69017",
+      "size": 313053
+    },
+    {
+      "path": "previews/v3.2/work-item-board.png",
+      "sha256": "98a14df58c26d1dff1ddf50fcb777846044f3253f91137d8d261f2e3d8895995",
+      "size": 154083
+    },
+    {
+      "path": "previews/v3.2/work-item-detail.png",
+      "sha256": "e59ca2012e6b802fd8447db96415489cb332f0fc977d7563e8e9b1242a123cf1",
+      "size": 115862
+    },
+    {
+      "path": "previews/v3.2/work-items.png",
+      "sha256": "d02168ed5b0190172ac1836f0e4e0ac32507d1645e771fb1dadb24691378ebe0",
+      "size": 128027
+    },
+    {
+      "path": "qa/alignment_scan_v522.json",
+      "sha256": "2a1d18eb3c0518f0dbc15634d6e30b4281bd4f4c7f36b27f0f05926e1e89edaf",
+      "size": 20038
+    },
+    {
+      "path": "qa/alignment_viewport_evidence.json",
+      "sha256": "8e3cbed61fb4d196eb446a8bf445fb31ca89bc916f9255691d0cb5cf1344ec97",
+      "size": 1203
+    },
+    {
+      "path": "qa/v4.1-test-results.txt",
+      "sha256": "cd1512398621bc2e825c1aa4f810a194ab03e1a3fbbe948181a3f84f6a54e4d9",
+      "size": 29847
+    },
+    {
+      "path": "qa/v54_final_acceptance.json",
+      "sha256": "1b84989937ff0976a1520a978f0fbe34e268a95419ef57065d1191fa26caec12",
+      "size": 1445
+    },
+    {
+      "path": "qa/v54_migration_acceptance.json",
+      "sha256": "54778c6e97be175155eb4e376dfad5d8797215b0bc39ed48a98c54008438cdef",
+      "size": 544
+    },
+    {
+      "path": "qa/v54_regression_matrix.json",
+      "sha256": "17d4c1b244fe1c261a3c409729b3bb744c75dae53490f7200d81c57d130ce3df",
+      "size": 5656
+    },
+    {
+      "path": "server.py",
+      "sha256": "d843504d2934e3ff745bb7e4c6c2045fef61e836964f1bdccd53e716a334c9cd",
+      "size": 119360
+    },
+    {
+      "path": "start-mac-linux.sh",
+      "sha256": "d1c21a6a212eb0fdd2bed8bbf3f743cd585c933ca9ab8a690b698942269cf094",
+      "size": 281
+    },
+    {
+      "path": "start-windows.bat",
+      "sha256": "3751d09b2022fcbed0e928df3fb72638434adaebafdda948ddcccecfa71f4af0",
+      "size": 454
+    },
+    {
+      "path": "static/apollo-icons/activity.svg",
+      "sha256": "1d314f067ecff264a9966162f4bbb999711c8e7348aaaa6cbfec97fd14b9ffeb",
+      "size": 1620
+    },
+    {
+      "path": "static/apollo-icons/admin.svg",
+      "sha256": "5abecaa64489f0571bc71c844c7c0ebc38982321de727811a7c32b1bc5f2bf78",
+      "size": 753
+    },
+    {
+      "path": "static/apollo-icons/arrow.svg",
+      "sha256": "e02691a283a0cc09a116f842383c643aabcf3df9ca25521f12c961bfcaf19d99",
+      "size": 221
+    },
+    {
+      "path": "static/apollo-icons/check.svg",
+      "sha256": "0481df7bc8d6cb104e92740bc356eaf501ac1d86cb7e908c264c3a9cdd1e654c",
+      "size": 228
+    },
+    {
+      "path": "static/apollo-icons/chevron.svg",
+      "sha256": "8ca2dbe0e951fe978e17a850590f291c9a03b95261b0e499f32939cefdbc4927",
+      "size": 217
+    },
+    {
+      "path": "static/apollo-icons/clients.svg",
+      "sha256": "6b7939a76310969452e9c8b59a36755732ae747a45b87d5b06f33b4c3cc3cbfe",
+      "size": 482
+    },
+    {
+      "path": "static/apollo-icons/documentation.svg",
+      "sha256": "6633cc14674683c7ea9ed4331500b3591786a72b07256612e9ff87b1ca665d4a",
+      "size": 620
+    },
+    {
+      "path": "static/apollo-icons/download.svg",
+      "sha256": "0e1e14fbddc763ce9a82bd116ba57474681a99fe7a1f04cacfde9b22734f7146",
+      "size": 593
+    },
+    {
+      "path": "static/apollo-icons/edit.svg",
+      "sha256": "25fbcab7813597ef15dd1a549a2aba6d13f85c216f9c33d92571a8be4cf7c907",
+      "size": 477
+    },
+    {
+      "path": "static/apollo-icons/form.svg",
+      "sha256": "b8b512e724ca0dd9e457bce24937185d0a73f2add28d8c15af272c0ba1f21124",
+      "size": 2900
+    },
+    {
+      "path": "static/apollo-icons/formbuilder.svg",
+      "sha256": "03a308b9580663ea629b6f6cd7e85d75f0727de677c63b4bf4c4a93158983ce5",
+      "size": 576
+    },
+    {
+      "path": "static/apollo-icons/formfill.svg",
+      "sha256": "b8b512e724ca0dd9e457bce24937185d0a73f2add28d8c15af272c0ba1f21124",
+      "size": 2900
+    },
+    {
+      "path": "static/apollo-icons/forms.svg",
+      "sha256": "b8b512e724ca0dd9e457bce24937185d0a73f2add28d8c15af272c0ba1f21124",
+      "size": 2900
+    },
+    {
+      "path": "static/apollo-icons/formsubmissions.svg",
+      "sha256": "36853ae8f57fa72f5a371673db9b5617f7ec1dd4971f05692b2a37b5883add8d",
+      "size": 350
+    },
+    {
+      "path": "static/apollo-icons/info.svg",
+      "sha256": "dd633ca8f0b7f0ee4ab9f9e2315c9baac6ad9293f8fbdcbec0d51553bc1792cd",
+      "size": 395
+    },
+    {
+      "path": "static/apollo-icons/insights.svg",
+      "sha256": "fee979fcd1f3517197f89ebd4ff2f4f64e3360deae0634b6e3e38530cc27ff96",
+      "size": 407
+    },
+    {
+      "path": "static/apollo-icons/invoices.svg",
+      "sha256": "36853ae8f57fa72f5a371673db9b5617f7ec1dd4971f05692b2a37b5883add8d",
+      "size": 350
+    },
+    {
+      "path": "static/apollo-icons/layout.svg",
+      "sha256": "efd6725ae04f70172594f13b51d91a55c26d2df0b4fa2b83d68b60c954952325",
+      "size": 420
+    },
+    {
+      "path": "static/apollo-icons/lock.svg",
+      "sha256": "fc2989cc4616fbdac5d77ea2d46195517e8b28fff1d907e3305f9952309735d3",
+      "size": 553
+    },
+    {
+      "path": "static/apollo-icons/mail.svg",
+      "sha256": "9993c09fe386986fb9a3cce8f27d0a09e828b6dd61242a169456ef13444b6fcd",
+      "size": 312
+    },
+    {
+      "path": "static/apollo-icons/menu.svg",
+      "sha256": "59b2294ec25c6c26c96ade94a70b71b8475d80b6f9a773da0a5b1f62a4a8695f",
+      "size": 184
+    },
+    {
+      "path": "static/apollo-icons/myday.svg",
+      "sha256": "baae6122e10df5ae63499cfa9c8d24564157704a1089e06891803a9e62b99bc5",
+      "size": 619
+    },
+    {
+      "path": "static/apollo-icons/overview.svg",
+      "sha256": "0d8dbb064de01e51c7a590c20da7a7bc65bd8dbf60148ed9584e60b4e4450e52",
+      "size": 501
+    },
+    {
+      "path": "static/apollo-icons/plus.svg",
+      "sha256": "e60040f29eacecb7b927ff3f1bc30adf06897369926c4955e99fcd8879803575",
+      "size": 177
+    },
+    {
+      "path": "static/apollo-icons/search.svg",
+      "sha256": "cb237a6386e1d8b795c018800f02a73e00b5310bd4425e9ff2a120484fe88af7",
+      "size": 688
+    },
+    {
+      "path": "static/apollo-icons/settings.svg",
+      "sha256": "54bfad6ab551a786fb150a666981669be220a01e5a725006621518a2890a4bfd",
+      "size": 2560
+    },
+    {
+      "path": "static/apollo-icons/tasks.svg",
+      "sha256": "d2064698704aa6a411802f004ba89bc9ff3a70a26cd64a201033a3151bc83710",
+      "size": 244
+    },
+    {
+      "path": "static/apollo-icons/team.svg",
+      "sha256": "94a7dd301886673be4936af37532d5b1454e6e66d7009d9e859ba127caf6f1f4",
+      "size": 766
+    },
+    {
+      "path": "static/apollo-icons/trash.svg",
+      "sha256": "e67c04c3962dab213f110cbce1352b4b7f4f4d3ed2e4b2b726a174277897820d",
+      "size": 287
+    },
+    {
+      "path": "static/apollo-icons/undo.svg",
+      "sha256": "e78667ee942b933cbe2223c0c8101b9e22d9dbc2b6bcbb0a12a39f408f5b6ec6",
+      "size": 352
+    },
+    {
+      "path": "static/apollo-icons/workboard.svg",
+      "sha256": "efd6725ae04f70172594f13b51d91a55c26d2df0b4fa2b83d68b60c954952325",
+      "size": 420
+    },
+    {
+      "path": "static/apollo-icons/workflows.svg",
+      "sha256": "048786610816f4d551c70d7286b07f8cb843ad9436396e4652e42c3ef6c2dfd8",
+      "size": 2499
+    },
+    {
+      "path": "static/apollo-icons/workitem.svg",
+      "sha256": "1324ba2849b072d25703e1ed39ad3e5d6315be8e81cb0638f7c5f3d79f1fcd2b",
+      "size": 401
+    },
+    {
+      "path": "static/apollo-icons/workitems.svg",
+      "sha256": "818755e72f8355646f7173f1a1cdabd90f7e82e7c5a2b1712ff48a8eeb94be0e",
+      "size": 534
+    },
+    {
+      "path": "static/app.js",
+      "sha256": "8cd32f12f2641aa99e930c9fb1097a27a751f4a1c4bc47a8cb3bec7b37f290da",
+      "size": 140049
+    },
+    {
+      "path": "static/compact-apollo.css",
+      "sha256": "369d62f6e898eeb551e6b7d2bce2dfd6032ef07939e59bd13f2060d8dbccdbd2",
+      "size": 10140
+    },
+    {
+      "path": "static/components.css",
+      "sha256": "65203c1b80cccc7147ba2e74a75608e36f6e89300ee6a872a6d45b04adee961e",
+      "size": 6314
+    },
+    {
+      "path": "static/connections_ui.js",
+      "sha256": "226fc7cdc211bea5f1828a019b4fbd73737a407e9dc6d01943653b6f82866acf",
+      "size": 20518
+    },
+    {
+      "path": "static/forms_ui.js",
+      "sha256": "3ab28e43ce93e0d997bf5c7fc036bb22e8ff605afdd69ed11097b798de6e803b",
+      "size": 58876
+    },
+    {
+      "path": "static/icon-192.png",
+      "sha256": "e20e66800b72e70c4ed78ea383290e6c7f0421f1b5d3dd75efa699f71f5dc7b7",
+      "size": 4465
+    },
+    {
+      "path": "static/icon-512.png",
+      "sha256": "a8e98b9675f2d31411573ef712d24853074304ac6f51f66b3183539e6adeddf9",
+      "size": 12595
+    },
+    {
+      "path": "static/icon.svg",
+      "sha256": "7b67e0f9a0ceafe65004024a73f86d8f07ccdbc1ef74356e509764b9e67e8f4d",
+      "size": 280
+    },
+    {
+      "path": "static/index.html",
+      "sha256": "83498167ef0be05708cf61d17206c95ba2c2e8602e0cfca2a777b150ccf719c2",
+      "size": 1404
+    },
+    {
+      "path": "static/manifest.webmanifest",
+      "sha256": "85d4317672bc4534c17357e8072f985346544f5cc175dc6cb154a960e67997bf",
+      "size": 627
+    },
+    {
+      "path": "static/service-worker.js",
+      "sha256": "71ac997895a367dfc495b2566c8627a890efac47f54099fc38270095b022562e",
+      "size": 2130
+    },
+    {
+      "path": "static/styles.css",
+      "sha256": "a573fde396bf7245965ec8e2cbc6068739baed360d3131ab1cac27dde3a98f2c",
+      "size": 177469
+    },
+    {
+      "path": "static/tokens.css",
+      "sha256": "ce03474fcdd6df7043c09805526fd5a8c1fe7640390031c3c5fff51d0a55cb45",
+      "size": 2266
+    },
+    {
+      "path": "static/workflow_ui.js",
+      "sha256": "5b4f0fc61cb05df13814399d8d8a4e9aa16d210c223f95d17d27bcf32c8a618b",
+      "size": 62261
+    },
+    {
+      "path": "tests/browser_alignment_v522.py",
+      "sha256": "0b9016bfb6dff590ac311157f5954894ec9a73e8f28b2341f728d802aa9e0107",
+      "size": 9713
+    },
+    {
+      "path": "tests/browser_mobile_alignment_v522.py",
+      "sha256": "683995e2572f731cdb51b28cc9815eca9cc9923e3f4bd23752127e7d14f44f3f",
+      "size": 7890
+    },
+    {
+      "path": "tests/browser_native_acceptance_v481.py",
+      "sha256": "71a460e9bf75365c8f6fb7b66acebc8838c6b9b92dfe1236faee702f4b5080ab",
+      "size": 7891
+    },
+    {
+      "path": "tests/browser_smoke_v44.py",
+      "sha256": "34c9f2ad1ac1d7a87c9f75b746f8e2acc5a1fc13d4ef58bba9aed6af05582c88",
+      "size": 2154
+    },
+    {
+      "path": "tests/browser_smoke_v48.py",
+      "sha256": "92347c1d9a4402c644ae7841d8e0bda05c93767780278ba35219a1b569858583",
+      "size": 7232
+    },
+    {
+      "path": "tests/browser_smoke_v481.py",
+      "sha256": "0dd40b7c3ff3b2db9a0b60b9a0ade927963e383039e386378add21a860a287bd",
+      "size": 8087
+    },
+    {
+      "path": "tests/browser_smoke_v49.py",
+      "sha256": "a0d5de08931aecbcfe9852f9e6141c917c7c15b0c59bf771704074bfc36ace9d",
+      "size": 11326
+    },
+    {
+      "path": "tests/browser_smoke_v50.py",
+      "sha256": "6fd66740eea7e980fed77c534c29b7beb60392de656b190183b60aa79c6108f9",
+      "size": 12407
+    },
+    {
+      "path": "tests/browser_smoke_v51.py",
+      "sha256": "ff3bc5b2536c536868c3cd8506d1cb08b6d02421a5ba15bc34ba223980c96232",
+      "size": 10985
+    },
+    {
+      "path": "tests/browser_smoke_v52.py",
+      "sha256": "2f1ff15526db7f9498718de70c1ad9281956c76e66d3852781b6024c60f4a2ff",
+      "size": 12421
+    },
+    {
+      "path": "tests/browser_smoke_v521.py",
+      "sha256": "91b9f12afbaf2d5495d919ca2785cccc12b00167c6a5425862ba435178e5daef",
+      "size": 13425
+    },
+    {
+      "path": "tests/browser_v54_acceptance.py",
+      "sha256": "291acf0255e908b0a03850dca8d277101b83a754ab38f702b756fa3bc3e212d3",
+      "size": 10355
+    },
+    {
+      "path": "tests/fixtures/legacy_v43.sqlite3",
+      "sha256": "787830e689f9632bc16da4ae6fbf1d35d620492215173567ac31c37da3b69756",
+      "size": 208896
+    },
+    {
+      "path": "tests/fixtures/legacy_v49_sample.sqlite3",
+      "sha256": "182947394adbc32cca2e8fe8f150ed6ce0acef76f82e0c8aff26a8a73c29545b",
+      "size": 364544
+    },
+    {
+      "path": "tests/migration_acceptance_v54.py",
+      "sha256": "5ab5d5d9e9f7c04403f85960ae6074e5e2de141e5c16f34a87781bc38775826c",
+      "size": 8747
+    },
+    {
+      "path": "tests/test_alignment_v522.py",
+      "sha256": "d602ad13d31f27f17c2e1de106d2247656d77fc0e969c349727ee337b5cec9c4",
+      "size": 1833
+    },
+    {
+      "path": "tests/test_custom_controls.py",
+      "sha256": "796c05a1500e71eba5e3f7c81a2bcf9b696d58f02f0034e8b371f0762cba7fe6",
+      "size": 3647
+    },
+    {
+      "path": "tests/test_design_system.py",
+      "sha256": "17f52ae72002718f43d69c37e6bbacd76f9b6bf36f97dbaa120e821519f852af",
+      "size": 3495
+    },
+    {
+      "path": "tests/test_form_connections.py",
+      "sha256": "8c05b0376023ccc02c160396095f986e987068eb6968b3e68d56430135959199",
+      "size": 9604
+    },
+    {
+      "path": "tests/test_forms.py",
+      "sha256": "6785b67db7d2f24606d6edf870a52b8f4595c132cd1e169a719fd051725e0428",
+      "size": 14243
+    },
+    {
+      "path": "tests/test_offline_readiness.py",
+      "sha256": "ca92453f6fd012f5e2fa746a07f40adfb4965ec13f9dd4399ebc16f83cc0c841",
+      "size": 4550
+    },
+    {
+      "path": "tests/test_server.py",
+      "sha256": "a1f4d0a7c23202838c3da5966910e7d7fbb36e066b50bdf76ed89900553d30dc",
+      "size": 10876
+    },
+    {
+      "path": "tests/test_startup_paths.py",
+      "sha256": "2a8e414d00d158889ec066646a40db74d0c55b500aac42eb49bea50db2342b89",
+      "size": 2305
+    },
+    {
+      "path": "tests/test_v42_workflows.py",
+      "sha256": "81c269e5a8fe2f94dd1d7bf72a92e0b4d2cd2fdded1e94d2f36e90b4fa5eb935",
+      "size": 4224
+    },
+    {
+      "path": "tests/test_v43_safety.py",
+      "sha256": "f273b9d979cb5a6e8528a9ab62d5c387eb0dc68ba1c995dc372d1c9161cb380b",
+      "size": 5510
+    },
+    {
+      "path": "tests/test_v44_access.py",
+      "sha256": "32074793fb7490f5755f4e1ab0f96b6b9358a52863c6277a0eeb3015bd0ef287",
+      "size": 1273
+    },
+    {
+      "path": "tests/test_v44_approval.py",
+      "sha256": "000026d293efbe48b90d832e0203dbfe488be9b6a1b39b7bc2f5a4ad0287cfe2",
+      "size": 1834
+    },
+    {
+      "path": "tests/test_v44_data_setup.py",
+      "sha256": "d5f79d962b26f43ac83ff48777edee3fc5aea44f24b4233fc8357ba9f5df1aa6",
+      "size": 3974
+    },
+    {
+      "path": "tests/test_v44_m365.py",
+      "sha256": "2cd5d9236e4fc19072eb4c3bbb05cfad577a8cc9afddd126d5140605e7fae8d1",
+      "size": 3792
+    },
+    {
+      "path": "tests/test_v44_migration.py",
+      "sha256": "e413d23fa490def7300c1dee3c2d43bcd9159420aeececebf1aa71cd3293c912",
+      "size": 1765
+    },
+    {
+      "path": "tests/test_v44_queue.py",
+      "sha256": "ab8d31591b3f61cc27c39ddae0009549cb22a4a7ff324cda07a6d0c2f397795c",
+      "size": 1791
+    },
+    {
+      "path": "tests/test_v45_builder.py",
+      "sha256": "8a587f886c453838bb2f01ce2eb032670bf5d1c12cfc02a41bfcec556f9bfb36",
+      "size": 2872
+    },
+    {
+      "path": "tests/test_v46_webhooks.py",
+      "sha256": "ccf00d3e01a9913dfbbf673d925df0ab371b2075da5e0510dec067b15f05eb6a",
+      "size": 6652
+    },
+    {
+      "path": "tests/test_v47_integrations.py",
+      "sha256": "0cf91f59318ec6ce53d749cee359ca178941119232967f743f711c8f4e643a23",
+      "size": 10951
+    },
+    {
+      "path": "tests/test_v481_audit_guard.py",
+      "sha256": "9e9f853129e5f444c203c0481bf8fcec7c8fff2c977e4a0de54c6db766987140",
+      "size": 922
+    },
+    {
+      "path": "tests/test_v481_migration_rehearsal.py",
+      "sha256": "cb2bddb932e30bc50148106ba92eb759ab2161db5d0f9e9d2b5413f56178629d",
+      "size": 1488
+    },
+    {
+      "path": "tests/test_v48_assurance.py",
+      "sha256": "9c9edf429bc932ce749edb10a52466d988bfa838ce1a3732afbb634b440b53a1",
+      "size": 5728
+    },
+    {
+      "path": "tests/test_v48_security.py",
+      "sha256": "7a104e8c60b5cce54bb0d00773ad01d2ff5792882de53b2ae740b4ca145b3709",
+      "size": 4069
+    },
+    {
+      "path": "tests/test_v49_advanced.py",
+      "sha256": "d84e4608f1fbb94c5e85562d971af24cc87c2ddba0d36819b93493fc340e6f2c",
+      "size": 9699
+    },
+    {
+      "path": "tests/test_v4_pwa.py",
+      "sha256": "586dfd9fc12e9f2f5700acb686dc235c2754fb12234e42d352ec1cd9f90cae3c",
+      "size": 1719
+    },
+    {
+      "path": "tests/test_v4_release.py",
+      "sha256": "b607da189933004637e7c80b59dad99979bed15447f072fb4f88908ca8d5cf48",
+      "size": 11053
+    },
+    {
+      "path": "tests/test_v4_ux_focus.py",
+      "sha256": "2c94de308e43ef9cb3e5a752f9e901c8e2beba7fe71473e167a4e029dc2457cf",
+      "size": 2302
+    },
+    {
+      "path": "tests/test_v50_assurance.py",
+      "sha256": "b57567282cb13767f455013df2eb638a322f74222c462492fd890759827e6bd7",
+      "size": 4832
+    },
+    {
+      "path": "tests/test_v50_mirrors.py",
+      "sha256": "5c807cf407829df55b4eb2b06537c6d99bf6dccbd174e7005eea617068d4c4ab",
+      "size": 6245
+    },
+    {
+      "path": "tests/test_v50_upgrade.py",
+      "sha256": "264174b3647b3f0c0805f4f16d88dde753bfbc6f26d7eb83c6b5724433ff85da",
+      "size": 982
+    },
+    {
+      "path": "tests/test_v511_closure.py",
+      "sha256": "ed580137f7323f5b75c36528ff283d4b3fff08f4f55546dce4f9cc53443e762e",
+      "size": 6263
+    },
+    {
+      "path": "tests/test_v512_docs.py",
+      "sha256": "15a4b26e2857f24368094f6886734005e2d8f258b4aa30bfb0c093daa494c66b",
+      "size": 1750
+    },
+    {
+      "path": "tests/test_v51_form_mirrors.py",
+      "sha256": "244070e8b13221155a4ea5656e856a90517c9f25be302f28065f8597c9a7b81e",
+      "size": 11662
+    },
+    {
+      "path": "tests/test_v51_operations.py",
+      "sha256": "190ff5794b5b69db6aee015ffb4f9fb91698df5d843d072e6ca4045ee49c9818",
+      "size": 1558
+    },
+    {
+      "path": "tests/test_v521_compact_apollo.py",
+      "sha256": "88a4c3cc49628927101e0bb71d92b97482613122c94ffc31ad2819cc740bef3d",
+      "size": 2240
+    },
+    {
+      "path": "tests/test_v52_graph_auth.py",
+      "sha256": "aad419ddd130a376b779dfe5aa5f986af795545b3eb61366d7c91ba0238b16cd",
+      "size": 7888
+    },
+    {
+      "path": "tests/test_v52_live_probe_contract.py",
+      "sha256": "94d4daa2e2ff66cd426461b507bcbc26d1963697ef85b6375581b82e61f011ec",
+      "size": 1677
+    },
+    {
+      "path": "tests/test_v52_local_design_system.py",
+      "sha256": "5ccd51beed74b2ee0f679d112e9315be4664e168427d39e0b36c6d56101e7f2c",
+      "size": 3016
+    },
+    {
+      "path": "tests/test_v54_form_governance.py",
+      "sha256": "2f376a0e73a6108176c4848f1890735ccb50a32257171ccad5fbc35cf27fc89f",
+      "size": 4354
+    },
+    {
+      "path": "tests/test_v54_workflow_impact.py",
+      "sha256": "8786913481325c64e4abbe325349a7a4af12b0952b4404d3118588082df74945",
+      "size": 4045
+    },
+    {
+      "path": "tests/test_workflows.py",
+      "sha256": "7d350c773f9e453d2ac13cc3cc6292a2f6e9bb74ca6a46b62647ace7e43949b4",
+      "size": 10453
+    },
+    {
+      "path": "third_party/apollo-ui-MIT-LICENSE.txt",
+      "sha256": "243a6dfaea2d0241c59b1a70c62ea0c31e87436e5efa51b853f1b372f829ec96",
+      "size": 1063
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Closure-Acceptance-Kit/CLOSURE_REGISTER.md",
+      "sha256": "0ecc8b1a79b903b8573b957ce2cf7208b70e281ea92b9e261eb30a86d1312b88",
+      "size": 3172
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Closure-Acceptance-Kit/ENVIRONMENT_TEST_RESULTS.md",
+      "sha256": "51ad137725204a6dd0b0abe5458e27202b7bcba1af2d7f571151ed6cd6a0263a",
+      "size": 1497
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Closure-Acceptance-Kit/EVIDENCE_REVIEW_TEMPLATE.json",
+      "sha256": "acc76697b8346da4e39510db065683aaadad3a8fa961662a145fb2074ccf8f22",
+      "size": 5589
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Closure-Acceptance-Kit/FINDINGS_REGISTER.json",
+      "sha256": "f9a1c9399486715eb373dda9a61c2dbf498b4ec4b10f086b65c6f03744b601d8",
+      "size": 7190
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Closure-Acceptance-Kit/FULL_APP_AUDIT_V5_1_2.md",
+      "sha256": "df734de15f79a974b7673c02aa4554cfff7253d52df4f3bebcd373a7f7fbb46c",
+      "size": 11832
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Closure-Acceptance-Kit/HISTORICAL_DATABASE_ACCEPTANCE.md",
+      "sha256": "29a60ab443fb595b3d8608de583c4a87a3f1db31332e0a8b8dd30a0e892d1bc0",
+      "size": 4499
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Closure-Acceptance-Kit/PARALLEL_ACCEPTANCE_RUNBOOK.md",
+      "sha256": "9f75c85756a203f5b14ef93e0bc281c6225a62c7178f9a60893cde7541b1599b",
+      "size": 9329
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Closure-Acceptance-Kit/README.md",
+      "sha256": "47f3d4c26b82392d926f7879d5c21e68cf2f691ab1429ead9f00324327510640",
+      "size": 1647
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Closure-Acceptance-Kit/SECURITY_REVIEW_SCOPE.md",
+      "sha256": "9f5796c05ce8ef9db05aaf806ca0aa95f0b5cb8ffe6f661907062115558a7d09",
+      "size": 2412
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Closure-Acceptance-Kit/evidence/browser-this-environment.json",
+      "sha256": "05a53ce0a98a342cb790835db0153740f2ef124d37f7d5ef7fc16cf166604d37",
+      "size": 767
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Closure-Acceptance-Kit/evidence/closure-review-example.json",
+      "sha256": "22b78a9ced96638f81a43f9eddc697d6c5341d1e5395b486a391ed8315866a9f",
+      "size": 2872
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Closure-Acceptance-Kit/evidence/fixtures/legacy_v43-acceptance.json",
+      "sha256": "b3ae0cb9dcbc6bf09bf5045c8f16824a01a0919bb4141e32bb854e32818426bb",
+      "size": 1802
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Closure-Acceptance-Kit/evidence/fixtures/legacy_v49_sample-acceptance.json",
+      "sha256": "dd2d2cd3d5773cf6a850c3afdf69546fcdb3bef02fb1846fa4a88457bccbc816",
+      "size": 1751
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Closure-Acceptance-Kit/review_evidence.py",
+      "sha256": "300836a15491b3b64b449dbc179a64b9f9abfc465da94ad69ff794568f450e74",
+      "size": 3924
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Closure-Acceptance-Kit/run_local_acceptance.py",
+      "sha256": "c343cb50a23c9296fb3bfc6f5768aff3e0defafac6f17d575b50524e35c34aee",
+      "size": 7877
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Closure-Acceptance-Kit/tests/test_acceptance_kit.py",
+      "sha256": "84168710dca14dcf458f0e689277d8016dff30be780b88bc523f5314eb7ce540",
+      "size": 1903
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/CLOSURE_REGISTER.md",
+      "sha256": "0ecc8b1a79b903b8573b957ce2cf7208b70e281ea92b9e261eb30a86d1312b88",
+      "size": 3172
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/ENVIRONMENT_TEST_RESULTS.md",
+      "sha256": "51ad137725204a6dd0b0abe5458e27202b7bcba1af2d7f571151ed6cd6a0263a",
+      "size": 1497
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/EVIDENCE_REVIEW_TEMPLATE.json",
+      "sha256": "acc76697b8346da4e39510db065683aaadad3a8fa961662a145fb2074ccf8f22",
+      "size": 5589
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/FINDINGS_REGISTER.json",
+      "sha256": "f9a1c9399486715eb373dda9a61c2dbf498b4ec4b10f086b65c6f03744b601d8",
+      "size": 7190
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/FULL_APP_AUDIT_V5_1_2.md",
+      "sha256": "df734de15f79a974b7673c02aa4554cfff7253d52df4f3bebcd373a7f7fbb46c",
+      "size": 11832
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/HARDENED_QA_RESULTS.json",
+      "sha256": "10a1869511f988808b6b73cd31b59e0fd1adc75e724ffb9a5d982e8911f5524d",
+      "size": 801
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/HISTORICAL_DATABASE_ACCEPTANCE.md",
+      "sha256": "29a60ab443fb595b3d8608de583c4a87a3f1db31332e0a8b8dd30a0e892d1bc0",
+      "size": 4499
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/PARALLEL_ACCEPTANCE_RUNBOOK.md",
+      "sha256": "d65ef0c686394838be585e593d8c77bd4ab6b9e044247f8f77c99776263bed25",
+      "size": 9610
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/README.md",
+      "sha256": "040380c63f2bfb4af299a805bd78afed9574a6c510fdd53a3123f274a6c8a63b",
+      "size": 1951
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/SAFE_HISTORICAL_ACCEPTANCE_STEPS.md",
+      "sha256": "3a5a091627e2dc960f9059f25d789289b1c1c555d8777f0c2a711c7d66503f0e",
+      "size": 4083
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/SECURITY_REVIEW_SCOPE.md",
+      "sha256": "9f5796c05ce8ef9db05aaf806ca0aa95f0b5cb8ffe6f661907062115558a7d09",
+      "size": 2412
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/evidence/browser-this-environment.json",
+      "sha256": "05a53ce0a98a342cb790835db0153740f2ef124d37f7d5ef7fc16cf166604d37",
+      "size": 767
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/evidence/closure-review-example.json",
+      "sha256": "22b78a9ced96638f81a43f9eddc697d6c5341d1e5395b486a391ed8315866a9f",
+      "size": 2872
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/evidence/fixtures/legacy_v43-acceptance.json",
+      "sha256": "b3ae0cb9dcbc6bf09bf5045c8f16824a01a0919bb4141e32bb854e32818426bb",
+      "size": 1802
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/evidence/fixtures/legacy_v49_sample-acceptance.json",
+      "sha256": "dd2d2cd3d5773cf6a850c3afdf69546fcdb3bef02fb1846fa4a88457bccbc816",
+      "size": 1751
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/review_evidence.py",
+      "sha256": "300836a15491b3b64b449dbc179a64b9f9abfc465da94ad69ff794568f450e74",
+      "size": 3924
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/run_local_acceptance.py",
+      "sha256": "97239a0bd77863588a046daa23f1570155b4ebd95ce61cd75f3347600c9a197e",
+      "size": 10213
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/tests/test_acceptance_kit.py",
+      "sha256": "84168710dca14dcf458f0e689277d8016dff30be780b88bc523f5314eb7ce540",
+      "size": 1903
+    },
+    {
+      "path": "tools/historical-acceptance/TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit/tests/test_hardened_runner.py",
+      "sha256": "61e3a056e150a5c0499f7932a9674774fdfb8aa7907c4aa49ae479d3ab578394",
+      "size": 3041
+    },
+    {
+      "path": "tools/historical-tests/v4.8/test_reference_style.py",
+      "sha256": "9f31917775045191e66a2ff0f603715bd01ce5c44f1e9920729529337d72c9ee",
+      "size": 1516
+    },
+    {
+      "path": "verify_upgrade.py",
+      "sha256": "274bdaf1327069bf5b0ada3b8e467e2945dfd1748d0a987ca766a986ae2a4819",
+      "size": 6678
+    },
+    {
+      "path": "workflow_engine.py",
+      "sha256": "0d7c9ff8c8d00c44f0c2de19acf6a68a686579b9cabe356fe6da5df16ee97d45",
+      "size": 42247
+    }
+  ]
+}

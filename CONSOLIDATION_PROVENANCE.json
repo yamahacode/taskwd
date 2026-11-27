@@ -1,0 +1,178 @@
+{
+  "candidate": "v5.3 staging",
+  "archive_count": 22,
+  "source_baseline": "TaskAFDY-Studio-v5.2.2-Alignment-Audit.zip",
+  "oauth_recovery_source": "TaskAFDY-Studio-v5.2-M365-Assurance.zip",
+  "operational_database_included": false,
+  "data_migrations_changed": false,
+  "source_inventory_files": 289,
+  "archives": [
+    {
+      "archive": "TaskAFDY-Studio-v2-LOCAL.zip",
+      "sha256": "0b0d844c75c10080772476978f5f36acf2694867f7dcf7b2b0d600344948bd80",
+      "file_count": 26,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Studio-v3.2-Refined-UI-LOCAL.zip",
+      "sha256": "b63823faef00928fee7cb4df608cd66329634aad66ddd64529f0cef5307d1a4c",
+      "file_count": 36,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Studio-v4.5-Dynamic-Pages-Forms.zip",
+      "sha256": "8ede1763e153f2a8d34e3735f04a1e20a0544228f6c35eb76e6aca8fb762990c",
+      "file_count": 91,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Studio-v4.6-Incoming-Webhooks.zip",
+      "sha256": "1d8afa3c7caa1acd8711bb5a89062bace66b9e8cb6d49b4f10da323a42d47163",
+      "file_count": 96,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Studio-v4.7-Outgoing-Webhooks-External-Data.zip",
+      "sha256": "c453b59611d589950b3e11beb1a0bafe2629e863f82290e65251d75b2cec6ee9",
+      "file_count": 100,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Studio-v4.7.1-Offline-Verified.zip",
+      "sha256": "6e8535989cccff8213422512e89e22c2e241ead150e04d453bb946e0dcbcf703",
+      "file_count": 103,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Studio-v4.8-Clean-Workspace-Style.zip",
+      "sha256": "efcc69c4cf0a0fd0f825155cb7da4597bbb1ecccfc0e497ad087275ae0b59737",
+      "file_count": 106,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Studio-v4.8-Workflow-Assurance.zip",
+      "sha256": "979f685d42185a7407e3cc7767e48c61f2bd5498fe01ba78240c5f27bd3da088",
+      "file_count": 111,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Studio-v4.8.1-Extended-QA.zip",
+      "sha256": "d0d30b5fcc434cc49e7ff191fd6b5b2da95fc74b3eeeb2ebe6d68e4cdc15aeb9",
+      "file_count": 118,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Studio-v4.9-Advanced-Data-Forms.zip",
+      "sha256": "65ca65e7658ac5a85951410fe840dd4ae346b898e705433c52de3e5a3fd6a810",
+      "file_count": 123,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Studio-v5.0-Sync-and-Assurance.zip",
+      "sha256": "a47b85b5061562ca428fbeaa62de20990e23f13ae98a514c0930158d0642fbce",
+      "file_count": 134,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Studio-v5.1-FormSync-Operational-Assurance.zip",
+      "sha256": "4f1ca1c023b52222266b92600cf2c122c4ca53340dc40baa12fbf7cda3d94638",
+      "file_count": 144,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Studio-v5.1.1-Closure-Assurance.zip",
+      "sha256": "6f576bf5ac9ff0c8cd3f7da9e3c4bb617baf1f5102cb02aeea7fd929d7e87c07",
+      "file_count": 150,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Studio-v5.1.2-Audit-Documentation.zip",
+      "sha256": "fe60910305d9a04ef7ce225f29972efad4eb793da38d5b3f1a01b48370735b30",
+      "file_count": 157,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Studio-v5.2-Local-Design-System.zip",
+      "sha256": "f18e733cb21d6f4e5a1931155466491f8044db3ddf52b14375b780a7ac33bef7",
+      "file_count": 167,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Studio-v5.2-M365-Assurance.zip",
+      "sha256": "06ba82de809d57acdc46d3f65aefb8e162fc1b68885bbfc94b82f80b66cd440a",
+      "file_count": 167,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Studio-v5.2.1-Compact-Apollo-Icons.zip",
+      "sha256": "eaf733ce0cff49c3051e79c7dd08e48b455a9ff9055203045e5ed7e98ba32ce1",
+      "file_count": 210,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Studio-v5.2.2-Alignment-Audit.zip",
+      "sha256": "1125bb47136eb55bf1fb07b3ff48791ab464763dff38d3248c52d36b18431267",
+      "file_count": 218,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-Work-Management-ASML-Blue-LOCAL.zip",
+      "sha256": "6d9f0baead48bdb8719187c86bd8ea4fef36393d41274209b4f45297f1754535",
+      "file_count": 32,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-local.zip",
+      "sha256": "98c9a2463b3f80bccb8dbb9395d03f3e78d83f615f9679569dadbfbf8bf58be6",
+      "file_count": 18,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-v5.1.2-Closure-Acceptance-Kit.zip",
+      "sha256": "a31f9d7c59885f12843607b7733e49ca37ac775f45cfac510fc147c9aed6b281",
+      "file_count": 16,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    },
+    {
+      "archive": "TaskAFDY-v5.1.2-Hardened-Historical-Acceptance-Kit.zip",
+      "sha256": "e5dcc8b42481bfe3739c0236e2c36363d7f12eb7aa52f14e7a9086f238bf6cc3",
+      "file_count": 19,
+      "crc_valid": true,
+      "absent_after_reconciliation": []
+    }
+  ],
+  "missing_after_reconciliation": [],
+  "archival_files_relocated": [
+    "previews/v2/",
+    "previews/v3.2/",
+    "previews/blue/",
+    "tools/historical-acceptance/",
+    "tools/historical-tests/v4.8/"
+  ],
+  "excluded_transient_files": [
+    "tests/fixtures/legacy_v49_sample.sqlite3-wal",
+    "tests/fixtures/legacy_v49_sample.sqlite3-shm"
+  ],
+  "scope_note": "File presence and CRC, not proof of identical behavior or successful live M365 tenant integration. Newest same-name application files retained unless specifically reconciled."
+}

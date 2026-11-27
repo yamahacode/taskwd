@@ -1,0 +1,153 @@
+{
+  "baseline": "TaskAFDY Studio v5.1.2",
+  "audit_source": "FULL_APP_AUDIT_V5_1_2.md",
+  "generated_at_utc": "2026-11-18",
+  "production_signoff": false,
+  "rule": "Automated results and evidence file hashes are receipts, never independent or owner approval.",
+  "resolved_not_in_scope": {
+    "id": "F15",
+    "description": "Help/documentation metadata, reported fixed in baseline audit"
+  },
+  "findings": [
+    {
+      "id": "F01",
+      "priority": "Critical",
+      "finding": "Historical database migration and content preservation",
+      "acceptance_condition": "Real owner-authorized backup migration with row/hash checks; attachments; sampled submission, invoice, workflow and audit records",
+      "required_approver_role": "Data owner",
+      "required_evidence": "Real database backup, acceptance JSON, signed sampling and source hash",
+      "state": "OPEN - evidence and human approval required",
+      "evidence_receipts": []
+    },
+    {
+      "id": "F02",
+      "priority": "Critical",
+      "finding": "Installed browser and OS acceptance",
+      "acceptance_condition": "Native Playwright on intended device; permissions, drag-and-drop, uploads, keyboard/mobile/offline checks",
+      "required_approver_role": "App owner",
+      "required_evidence": "Native browser JSON, manual signed device matrix and screenshots",
+      "state": "OPEN - evidence and human approval required",
+      "evidence_receipts": []
+    },
+    {
+      "id": "F03",
+      "priority": "Critical",
+      "finding": "Independent production security assessment",
+      "acceptance_condition": "Qualified external assessment and retest of all high/critical findings",
+      "required_approver_role": "Security assessor",
+      "required_evidence": "Signed assessment, issues and remediation retest report",
+      "state": "OPEN - evidence and human approval required",
+      "evidence_receipts": []
+    },
+    {
+      "id": "F04",
+      "priority": "Critical",
+      "finding": "Disaster recovery and off-device restore",
+      "acceptance_condition": "Encrypted off-device backup, restore on second device; RPO/RTO and alert drill",
+      "required_approver_role": "Backup and operations owner",
+      "required_evidence": "Second-device recovery log, checksums, restoration and alert receipts",
+      "state": "OPEN - evidence and human approval required",
+      "evidence_receipts": []
+    },
+    {
+      "id": "F05",
+      "priority": "High",
+      "finding": "Live Microsoft 365 synchronization",
+      "acceptance_condition": "Round-trip Lists, Excel and submission sync in approved tenant; offline/conflict/permission cases",
+      "required_approver_role": "Microsoft 365 administrator",
+      "required_evidence": "Redacted Graph test cases, destination IDs, conflict and retry logs",
+      "state": "OPEN - evidence and human approval required",
+      "evidence_receipts": []
+    },
+    {
+      "id": "F06",
+      "priority": "High",
+      "finding": "Graph token lifecycle",
+      "acceptance_condition": "Use approved OAuth renewal or documented token-rotation schedule with expiry alert drill",
+      "required_approver_role": "Integration/security owner",
+      "required_evidence": "Token lifecycle specification, scoped permissions and successful expiry/rotation evidence",
+      "state": "OPEN - evidence and human approval required",
+      "evidence_receipts": []
+    },
+    {
+      "id": "F07",
+      "priority": "High",
+      "finding": "Remote conflict and delete policy",
+      "acceptance_condition": "Test simultaneous Excel edits, resolve conflicts with audit trail, approve tombstone/delete behavior",
+      "required_approver_role": "Integration owner",
+      "required_evidence": "Conflict-resolution tests and signed deletion policy",
+      "state": "OPEN - evidence and human approval required",
+      "evidence_receipts": []
+    },
+    {
+      "id": "F08",
+      "priority": "High",
+      "finding": "Operational alert delivery and ownership",
+      "acceptance_condition": "Scheduled local monitoring, alert escalation, deliberately failed backup/job/sync",
+      "required_approver_role": "Operations owner",
+      "required_evidence": "Scheduler config, recipient receipt, incident owner and drill results",
+      "state": "OPEN - evidence and human approval required",
+      "evidence_receipts": []
+    },
+    {
+      "id": "F09",
+      "priority": "High",
+      "finding": "Independent audit retention",
+      "acceptance_condition": "Signed off-device append-only/WORM audit storage with tamper and recovery drill",
+      "required_approver_role": "Security/data governance owner",
+      "required_evidence": "Retention config, signed log event and tamper alert result",
+      "state": "OPEN - evidence and human approval required",
+      "evidence_receipts": []
+    },
+    {
+      "id": "F10",
+      "priority": "Medium",
+      "finding": "External data collector and connectors",
+      "acceptance_condition": "Either implement approved connectors/browser collection with tests, or sign off scoped limitations",
+      "required_approver_role": "Product/integration owner",
+      "required_evidence": "Business need decision, connector validation or limitation acceptance",
+      "state": "OPEN - evidence and human approval required",
+      "evidence_receipts": []
+    },
+    {
+      "id": "F11",
+      "priority": "Medium",
+      "finding": "Human approvals and survey analytics",
+      "acceptance_condition": "Define business requirements; implement and test, or explicitly defer with approved scope",
+      "required_approver_role": "Product/workflow owner",
+      "required_evidence": "Requirements, role and approval tests or signed deferment",
+      "state": "OPEN - evidence and human approval required",
+      "evidence_receipts": []
+    },
+    {
+      "id": "F12",
+      "priority": "Medium",
+      "finding": "Physical SQL schema management",
+      "acceptance_condition": "Confirm logical collections suffice, or implement controlled DDL migration with safety tests",
+      "required_approver_role": "Data owner",
+      "required_evidence": "Architecture decision record and any migration tests",
+      "state": "OPEN - evidence and human approval required",
+      "evidence_receipts": []
+    },
+    {
+      "id": "F13",
+      "priority": "Medium",
+      "finding": "Browser editing when local server stops",
+      "acceptance_condition": "Accept local-server-running offline mode or implement encrypted browser queue plus conflict tests",
+      "required_approver_role": "App owner",
+      "required_evidence": "Offline support decision and device test results",
+      "state": "OPEN - evidence and human approval required",
+      "evidence_receipts": []
+    },
+    {
+      "id": "F14",
+      "priority": "Medium",
+      "finding": "Automated retention and legal holds",
+      "acceptance_condition": "Define retention policy/holds and implement audited enforcement or approved manual controls",
+      "required_approver_role": "Data protection owner",
+      "required_evidence": "Retention/hold policy, deletion tests, approved controls",
+      "state": "OPEN - evidence and human approval required",
+      "evidence_receipts": []
+    }
+  ]
+}

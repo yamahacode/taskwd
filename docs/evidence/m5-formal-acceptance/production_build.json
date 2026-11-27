@@ -1,0 +1,23 @@
+{
+  "throttled_cold_load_slow_4g_4x_cpu": {
+    "dom_content_loaded_ms": 3048,
+    "load_ms": 3054,
+    "transfer_bytes": 512190
+  },
+  "canvas_chunk_on_initial_load": false,
+  "chunk_failure_recovery": "in-place retry",
+  "chunk_failure_shows_retry_and_recovers": true,
+  "canvas_chunk_loaded_on_demand": true,
+  "shell_style_unchanged_after_canvas_css": true,
+  "warm_cached_load": {
+    "dom_content_loaded_ms": 47,
+    "load_ms": 68
+  },
+  "console_and_page_errors": 0,
+  "bundle_budget_summary_gzip_bytes": {
+    "initialJsGzip": 106802,
+    "initialCssGzip": 404488,
+    "canvasJsGzip": 574870
+  },
+  "note": "synthetic baseline on isolated test data; not production performance certification"
+}

@@ -1,0 +1,82 @@
+/* TaskAFDY local design tokens, v5.2.
+   Canonical theme values formerly repeated in styles.css.
+   Original light/dark values are retained, including compact corners.
+   All assets and fonts remain offline; no Apollo UI source or assets included. */
+:root {
+  color-scheme:light;
+  --bg:#F5F7FA;
+  --panel:#FFFFFF;
+  --panel2:#F8FAFC;
+  --text:#172B40;
+  --muted:#617489;
+  --line:#E2E9F0;
+  --accent:#009FE3;
+  --accent-strong:#007FB7;
+  --accent-soft:#E8F6FD;
+  --accent-text:#0075AD;
+  --red:#C54B5B;
+  --green:#158363;
+  --amber:#AE771D;
+  --hover:#F1F7FA;
+  --shadow:0 2px 9px rgba(17,44,65,.025);
+  --sidebar:#0D2438;
+  --font-ui:"Inter","Segoe UI Variable","SF Pro Text",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",system-ui,sans-serif;
+  --font-display:"Inter","Segoe UI Variable Display","SF Pro Display",-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,"Noto Sans",system-ui,sans-serif;
+  --type-caption:12px;
+  --type-detail:13px;
+  --type-body:14px;
+  --type-action:14px;
+  --type-title:clamp(29px,2.45vw,35px);
+  --radius-micro:2px;
+  --radius-control:2px;
+  --radius-surface:4px;
+  --radius-overlay:4px;
+  --mobile-bar-height:72px;
+  --space-0:0;
+  --space-1:4px;
+  --space-2:8px;
+  --space-3:12px;
+  --space-4:16px;
+  --space-5:20px;
+  --space-6:24px;
+  --space-8:32px;
+  --space-10:40px;
+  --space-12:48px;
+  --ds-control-height:38px;
+  --ds-touch-target:44px;
+  --ds-motion-fast:140ms;
+  --ds-focus:#096FA3;
+  --ds-interactive-bg:#006D9F;
+  --ds-interactive-text:#FFFFFF;
+  --ds-danger-surface:#FFF0F2;
+  --ds-success-surface:#E9F7F1;
+  --ds-warning-surface:#FFF7E6;
+  --ds-disabled-opacity:.56;
+  --ds-layer-overlay:rgba(6,22,38,.64);
+}
+:root[data-theme="dark"] {
+  color-scheme:dark;
+  --bg:#0B1724;
+  --panel:#122536;
+  --panel2:#172E40;
+  --text:#EDF5FB;
+  --muted:#A7B9C8;
+  --line:#2C4253;
+  --accent:#48BFF5;
+  --accent-strong:#087DAF;
+  --accent-soft:#163E58;
+  --accent-text:#79D4FA;
+  --red:#FB8995;
+  --green:#69D9AA;
+  --amber:#F5CB7F;
+  --hover:#1B3447;
+  --shadow:none;
+  --sidebar:#091723;
+  --ds-focus:#8DE1FF;
+  --ds-interactive-bg:#087DAF;
+  --ds-interactive-text:#FFFFFF;
+  --ds-danger-surface:#44262E;
+  --ds-success-surface:#193C34;
+  --ds-warning-surface:#3C3320;
+  --ds-layer-overlay:rgba(0,0,0,.74);
+}

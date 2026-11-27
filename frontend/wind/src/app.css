@@ -1,0 +1,376 @@
+/* Accessible Apollo Future Light: official Core tokens; no local palette values. */
+html.future-light body.future-light { --primary: var(--color-primary-darker); --foreground-accent: var(--color-primary-darker); }
+/* Muted helper text sits on zinc-100 raised surfaces (cards, sidebar, top bar, form fields): use the official stronger token.
+   Wind resolves --muted-foreground from --foreground-muted on <body>, so both must be re-declared where the override applies. */
+body.future-light .wind-surface,
+body.future-light .wind-sidebar,
+body.future-light .wind-topbar,
+body.future-light .wind-search { --foreground-muted: var(--color-foreground-secondary); --muted-foreground: var(--color-foreground-secondary); }
+body.future-light .wind-metric,
+body.future-light .wind-auth-card,
+body.future-light .wind-modal,
+body.future-light .wind-board-task,
+body.future-light .wind-stage-section { --foreground-muted: var(--color-foreground-secondary); --muted-foreground: var(--color-foreground-secondary); }
+/* Future Dark: official link token keeps accent text on the selected surface at AA. */
+html.future-dark body.future-dark { --foreground-accent: var(--color-foreground-link); }
+/* Placeholders: native fields fall back to the browser default (3.66:1 on Future Light fills); use official tokens, still visibly lighter than entered text. */
+html.future-light body.future-light ::placeholder { color: var(--color-foreground-hover); opacity: 1; }
+html.future-dark body.future-dark ::placeholder { color: var(--color-foreground-de-emp); opacity: 1; }
+/* WCAG 1.4.11: form-control boundaries use the official de-emphasis foreground token (>= 3:1 on every surface). */
+html.future-light body.future-light, html.future-dark body.future-dark { --input: var(--color-foreground-de-emp); }
+/* Unstyled native selects (e.g. Team roles) rendered with no boundary at all; :where() keeps class-styled selects authoritative. */
+:where(html.future-light body.future-light, html.future-dark body.future-dark) select { border:1px solid var(--input); border-radius:4px; background:var(--surface-raised); padding:4px 8px; color:var(--foreground); }
+/* Apollo Wind's Future Input variant is a borderless fill (about 1.2:1 against the page). Restore a >= 3:1 boundary for text-entry controls. */
+html.future-light body.future-light :is([data-slot="input"], [data-slot="textarea"], [data-slot="select-trigger"]),
+html.future-dark body.future-dark :is([data-slot="input"], [data-slot="textarea"], [data-slot="select-trigger"]) { border:1px solid var(--input); }
+/* Apollo Core + Wind operational shell: compact, readable, accessible. */
+:root { font-family:var(--font-sans,Inter,"Segoe UI",system-ui,sans-serif); }
+* { box-sizing:border-box; }
+body {margin:0;}
+button,input,select {font:inherit;}
+button {cursor:pointer;}
+button:focus-visible, input:focus-visible, select:focus-visible {outline:2px solid var(--ring);outline-offset:2px;}
+.sr-only {position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}
+.quiet {color:var(--foreground-muted);}
+.wind-app {display:flex;min-height:100vh;background:var(--surface);color:var(--foreground);font-size:13px;}
+.wind-sidebar {width:216px;min-width:216px;background:var(--surface-raised);border-right:1px solid var(--border-subtle);
+  display:flex;flex-direction:column;height:100vh;position:sticky;top:0;z-index:30;}
+.wind-brand {height:65px;padding:14px 16px;display:flex;align-items:center;gap:10px;border-bottom:1px solid var(--border-subtle);}
+.wind-brand strong {display:block;font-size:15px;letter-spacing:-.3px;}
+.wind-brand small {display:block;font-size:9px;letter-spacing:.75px;font-weight:600;color:var(--foreground-muted);margin-top:1px;}
+.wind-logo {width:31px;height:31px;display:grid;place-items:center;background:var(--primary);
+  border-radius:5px;color:var(--foreground-on-accent);font-weight:750;font-size:16px;}
+.wind-nav-scroll {padding:11px 8px;overflow-y:auto;flex:1;}
+.wind-nav-group {margin-bottom:16px;}
+.wind-nav-label {color:var(--foreground-muted);font-size:10px;font-weight:700;letter-spacing:.6px;margin:12px 10px 7px;}
+.wind-nav-item {display:flex;align-items:center;gap:10px;padding:8px 11px;width:100%;text-align:left;
+  border:0;color:var(--foreground-secondary);background:transparent;font-size:12.5px;font-weight:550;min-height:36px;border-radius:5px;}
+.wind-nav-item svg {color:var(--foreground-muted);flex-shrink:0;}
+.wind-nav-item:hover {background:var(--surface-overlay);color:var(--foreground-accent);}
+.wind-nav-item.active {background:var(--surface-selected);color:var(--foreground-accent);font-weight:700;}
+.wind-nav-item.active svg {color:var(--foreground-accent);}
+.wind-sidebar-footer {min-height:72px;border-top:1px solid var(--border-subtle);display:flex;padding:12px;gap:9px;align-items:center;}
+.wind-avatar {background:var(--surface-selected);color:var(--foreground-accent);width:32px;height:32px;flex-shrink:0;
+ display:grid;place-items:center;border-radius:50%;font-weight:700;}
+.wind-user {min-width:0;flex:1;}
+.wind-user strong,.wind-user small {display:block;white-space:normal;overflow-wrap:anywhere;}
+.wind-user strong {font-size:12px;}.wind-user small {font-size:11px;color:var(--foreground-muted);text-transform:capitalize;}
+.wind-signout {border:0;background:transparent;color:var(--foreground-muted);font-size:11px;white-space:nowrap;}
+.wind-close,.wind-menu {display:none;}
+.wind-content {flex:1;min-width:0;display:flex;flex-direction:column;}
+.wind-topbar {height:65px;display:flex;align-items:center;gap:18px;background:var(--surface-raised);
+ border-bottom:1px solid var(--border-subtle);padding:0 28px;}
+.wind-breadcrumb {color:var(--foreground-muted);font-size:12px;}
+.wind-breadcrumb span {padding:0 8px;color:var(--foreground-muted);}
+.wind-breadcrumb strong {color:var(--foreground);font-weight:600;}
+.wind-top-actions {margin-left:auto;display:flex;gap:10px;align-items:center;}
+.workspace-switch select {border:1px solid var(--input);background:var(--surface-raised);
+ color:var(--foreground-secondary);border-radius:4px;padding:6px 9px;min-width:160px;max-width:240px;font-size:12px;}
+.wind-main {padding:24px 28px 18px;width:100%;max-width:1580px;margin:0 auto;}
+.wind-page-head {display:flex;justify-content:space-between;align-items:center;gap:16px;margin-bottom:22px;}
+.wind-page-head h1 {font-size:24px;line-height:1.2;letter-spacing:-.7px;font-weight:700;margin:4px 0 5px;}
+.overline {font-size:10px;font-weight:750;letter-spacing:1px;color:var(--foreground-muted);margin:0;}
+.wind-desc {font-size:12px;color:var(--foreground-muted);margin:0;line-height:1.55;}
+.wind-metrics {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-bottom:17px;}
+.wind-metric {display:flex;flex-direction:column;gap:5px;min-height:91px;padding:17px 19px!important;border:1px solid var(--border-subtle)!important;
+  border-radius:6px!important;box-shadow:none!important;background:var(--surface-raised)!important;}
+.wind-metric strong {font-size:26px;font-weight:700;line-height:1.15;letter-spacing:-.8px;color:var(--foreground);}
+.wind-metric span {font-size:12px;color:var(--foreground-muted);}
+.wind-landing-grid {display:grid;grid-template-columns:minmax(0,1.75fr) minmax(260px,1fr);gap:14px;}
+.wind-surface {background:var(--surface-raised)!important;border:1px solid var(--border-subtle)!important;
+ border-radius:6px!important;box-shadow:none!important;min-width:0;padding:18px 20px!important;}
+.wind-section-head,.wind-list-header {display:flex;justify-content:space-between;gap:12px;align-items:center;margin-bottom:14px;}
+.wind-section-head h2,.wind-list-header h2,.wind-start h2,.wind-admin h2 {font-size:15px;margin:0;font-weight:700;letter-spacing:-.25px;}
+.wind-section-head p,.wind-list-header p {margin:5px 0 0;font-size:12px;color:var(--foreground-muted);}
+.wind-mini-task {display:flex;align-items:center;gap:12px;min-height:61px;border-top:1px solid var(--border-subtle);padding:10px 3px;}
+.wind-mini-task>div {flex:1;min-width:0;}.wind-mini-task strong,.wind-mini-task small {display:block;white-space:normal;overflow-wrap:anywhere;}
+.wind-mini-task strong {font-size:12px;font-weight:600;}.wind-mini-task small {font-size:11px;color:var(--foreground-muted);margin-top:3px;}
+.wind-task-dot {height:7px;width:7px;border-radius:100%;background:var(--brand-subtle);flex-shrink:0;}
+.wind-start {display:flex;flex-direction:column;gap:8px;align-self:start;}
+.wind-start h2 {margin-bottom:8px;}
+.wind-start button {text-align:left;border:1px solid var(--border-subtle);border-radius:5px;background:var(--surface-raised);padding:13px;
+  display:flex;align-items:center;gap:11px;width:100%;color:var(--foreground-secondary);}
+.wind-start button:hover {border-color:var(--border-hover);background:var(--surface-overlay);}
+.wind-start button>div {flex:1;}
+.wind-start button strong,.wind-start button span {display:block;}
+.wind-start button strong {font-size:12px;color:var(--foreground);}.wind-start button span {font-size:11px;color:var(--foreground-muted);margin-top:3px;}
+.wind-list-header {flex-wrap:wrap;margin-bottom:13px;}
+.wind-filters {display:flex;align-items:center;gap:9px;}
+.wind-search {position:relative;display:flex;align-items:center;min-width:190px;}
+.wind-search svg {position:absolute;left:10px;color:var(--foreground-muted);}
+.wind-search input {padding-left:33px!important;width:100%;height:34px!important;}
+.wind-filters select,.wind-form select {height:34px;border:1px solid var(--input);border-radius:4px;background:var(--surface-raised);padding:5px 9px;color:var(--foreground-secondary);}
+.wind-table-scroller {width:100%;overflow-x:auto;}
+.wind-table {border-collapse:collapse;width:100%;min-width:760px;text-align:left;}
+.wind-table thead {background:var(--surface);}
+.wind-table th {font-size:10px;text-transform:uppercase;letter-spacing:.4px;font-weight:700;color:var(--foreground-muted);
+ border-bottom:1px solid var(--border-subtle);padding:11px 12px;}
+.wind-table td {padding:12px;border-bottom:1px solid var(--border-subtle);font-size:12px;color:var(--foreground-secondary);vertical-align:middle;}
+.wind-table tbody tr:hover {background:var(--surface);}
+.wind-table td strong,.wind-table td small {display:block;}
+.wind-table td strong {font-size:12px;color:var(--foreground);font-weight:650;}
+.wind-table td small {color:var(--foreground-muted);font-size:11px;margin-top:3px;}
+.wind-table th:first-child,.wind-table td:first-child {padding-left:9px;}
+.wind-last {text-align:right;}
+.wind-priority {text-transform:capitalize;font-size:12px;}
+.wind-priority.high,.wind-priority.urgent,.wind-due-late {color:var(--error)!important;font-weight:650;}
+.wind-register-row {display:flex;align-items:center;gap:12px;padding:13px 2px;border-top:1px solid var(--border-subtle);}
+.wind-register-row>div {flex:1;}
+.wind-register-row strong,.wind-register-row small {display:block;}
+.wind-register-row strong {font-size:12.5px;}.wind-register-row small {font-size:11px;color:var(--foreground-muted);margin-top:4px;}
+.wind-empty {display:flex;align-items:center;justify-content:center;flex-direction:column;gap:6px;
+ color:var(--foreground-muted);text-align:center;min-height:180px;padding:20px;}
+.wind-empty strong {font-size:13px;color:var(--foreground);}
+.wind-empty span {font-size:12px;}
+.wind-notice,.wind-error {display:flex;align-items:center;justify-content:space-between;gap:9px;
+ border-radius:4px;padding:10px 12px;margin:0 0 15px;font-size:12px;}
+.wind-notice {background:var(--success-background);color:var(--status-success-fg);}
+.wind-error {background:var(--error-background);color:var(--error);}
+.wind-notice button,.wind-error button {background:none;border:0;color:inherit;}
+.wind-loading-row {display:flex;align-items:center;gap:8px;font-size:12px;color:var(--foreground-muted);}
+.wind-foot {color:var(--foreground-muted);font-size:10px;margin-top:28px;}
+.wind-admin {padding:28px!important;max-width:650px;}
+.wind-admin h2 {margin:10px 0;}.wind-admin p {line-height:1.7;color:var(--foreground-muted);margin-bottom:15px;}
+.wind-modal-backdrop {position:fixed;inset:0;background:color-mix(in srgb,var(--foreground) 48%,transparent);display:grid;place-items:center;
+ z-index:60;padding:18px;}
+.wind-modal {width:min(440px,100%);padding:22px!important;border-radius:7px!important;background:var(--surface-raised)!important;}
+.wind-modal-head {display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;}
+.wind-modal-head h2 {font-size:17px;margin:0;}
+.wind-modal-head button {border:0;background:none;}
+.wind-form {display:flex;flex-direction:column;gap:16px;}
+.wind-form label {display:flex;flex-direction:column;gap:6px;font-size:12px;color:var(--foreground-secondary);font-weight:600;}
+.wind-form input {height:36px;}
+.wind-modal-actions {display:flex;justify-content:flex-end;gap:8px;}
+.wind-modal .quiet {font-size:12px;line-height:1.6;}
+.wind-auth {min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;background:var(--surface);}
+.wind-auth-mark {display:flex;align-items:center;gap:8px;color:var(--foreground-accent);font-size:16px;font-weight:750;margin-bottom:20px;}
+.wind-auth-mark span {font-size:10px;color:var(--foreground-muted);letter-spacing:.8px;}
+.wind-auth-card {background:var(--surface-raised)!important;border:1px solid var(--border-subtle)!important;
+ border-radius:8px!important;box-shadow:0 8px 34px color-mix(in srgb,var(--foreground) 6%,transparent)!important;padding:30px!important;width:min(420px,100%);}
+.wind-auth-card h1 {font-size:23px;margin:7px 0 9px;}
+.wind-auth-card .quiet {font-size:12px;line-height:1.6;margin-bottom:20px;}
+.wind-auth-card .text-link {display:block;margin:18px auto 0;border:0;color:var(--foreground-accent);background:none;font-size:12px;}
+.wind-loading {min-height:80vh;display:grid;place-items:center;color:var(--foreground-muted);}
+.wind-close {margin-left:auto;}
+@media(max-width:1080px) {
+ .wind-landing-grid {grid-template-columns:1fr;}
+ .wind-metrics {grid-template-columns:repeat(2,minmax(0,1fr));}
+}
+@media(max-width:750px) {
+ .wind-sidebar {position:fixed;transform:translateX(-100%);transition:transform .18s ease;width:244px;min-width:244px;box-shadow:8px 0 35px color-mix(in srgb,var(--foreground) 8%,transparent);}
+ .wind-sidebar.open {transform:translateX(0);}
+ .wind-close,.wind-menu {display:flex;border:0;background:transparent;color:var(--foreground-muted);align-items:center;padding:5px;}
+ .wind-scrim {position:fixed;inset:0;background:color-mix(in srgb,var(--foreground) 40%,transparent);z-index:20;}
+ .wind-topbar {height:55px;padding:0 14px;gap:10px;}
+ .wind-main {padding:19px 14px;}
+ .wind-page-head h1 {font-size:21px;}
+ .wind-surface {padding:14px!important;}
+ .workspace-switch select {min-width:0;width:120px;max-width:140px;}
+ .hide-mobile {display:none;}
+ .wind-metrics {gap:8px;}
+ .wind-metric {padding:14px!important;min-height:77px;}
+ .wind-metric strong {font-size:22px;}
+ .wind-filters {width:100%;}
+ .wind-search {flex:1;min-width:0;}
+ .wind-filters select {max-width:138px;}
+ .wind-page-head {align-items:flex-start;}
+}
+@media(prefers-reduced-motion:reduce) { .wind-sidebar {transition:none;} }
+
+/* Apollo canvas and distinct operator / administrator surfaces. All colors resolve through Apollo. */
+.wind-note {color:var(--foreground-muted);font-size:var(--text-sm,0.875rem);line-height:1.5;margin:var(--spacing-3,12px) 0;}
+.wind-note code {font-family:var(--font-mono,monospace);color:var(--foreground);}
+.wind-operation-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--spacing-4,16px);}
+.wind-operation-full {grid-column:1/-1;}
+.wind-detail {display:flex;flex-direction:column;gap:var(--spacing-3,12px);}
+.wind-detail h2,.wind-detail h3 {margin:var(--spacing-2,8px) 0;}
+.wind-step-list {display:flex;flex-wrap:wrap;gap:var(--spacing-2,8px);padding:0;list-style:none;}
+.wind-step-list li {padding:var(--spacing-3,12px);border:1px solid var(--border-subtle);border-radius:var(--radius);background:var(--surface-raised);}
+.wind-step-list li[aria-current="step"] {border-color:var(--brand);background:var(--brand-subtle);}
+.wind-step-list small {display:block;color:var(--foreground-muted);}
+.wind-step-action {padding:var(--spacing-4,16px);border:1px solid var(--border-subtle);border-radius:var(--radius);}
+.wind-fields {margin:var(--spacing-4,16px) 0;}
+.wind-fields input[type="checkbox"] {width:1rem;height:1rem;align-self:flex-start;}
+.wind-actions {display:flex;gap:var(--spacing-2,8px);align-items:center;flex-wrap:wrap;margin-top:var(--spacing-3,12px);}
+.wind-form textarea,.wind-field input {width:100%;border:1px solid var(--input);border-radius:var(--radius);padding:var(--spacing-2,8px);color:var(--foreground);background:var(--surface-raised);}
+.wind-history {display:flex;flex-direction:column;gap:var(--spacing-2,8px);}
+.wind-history>div {display:flex;justify-content:space-between;gap:var(--spacing-3,12px);border-top:1px solid var(--border-subtle);padding:var(--spacing-2,8px) 0;}
+.wind-history small {color:var(--foreground-muted);}
+.wind-admin-tabs {display:flex;gap:var(--spacing-2,8px);flex-wrap:wrap;margin-bottom:var(--spacing-4,16px);}
+.wind-studio {display:flex;flex-direction:column;gap:var(--spacing-4,16px);}
+.wind-studio-register {display:flex;flex-wrap:wrap;gap:var(--spacing-2,8px);}
+.wind-studio-fields {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--spacing-4,16px);}
+.wind-studio-fields label {display:flex;flex-direction:column;gap:var(--spacing-2,8px);}
+.wind-studio-workspace {display:grid;grid-template-columns:minmax(0,3fr) minmax(260px,1fr);gap:var(--spacing-4,16px);align-items:start;}
+.wind-studio-workspace>.wind-surface {min-width:0;}
+.wind-canvas {height:480px;min-height:300px;position:relative;border:1px solid var(--border-subtle);border-radius:var(--radius);overflow:hidden;background:var(--surface);}
+.wind-canvas .react-flow {width:100%;height:100%;}
+.wind-inspector .wind-form {gap:var(--spacing-3,12px);}
+.wind-inspector .wind-form label {min-width:0;}
+@media(max-width:1080px) {.wind-studio-workspace {grid-template-columns:1fr;}.wind-operation-grid {grid-template-columns:1fr;}}
+@media(max-width:750px) {.wind-studio-fields {grid-template-columns:1fr;}.wind-canvas {height:380px;}}
+
+/* Governed Form Studio: Apollo semantic tokens only. */
+.wind-role-choices {display:flex;flex-wrap:wrap;align-items:center;gap:var(--spacing-4,16px);border:1px solid var(--border-subtle);border-radius:var(--radius);margin-top:var(--spacing-4,16px);padding:var(--spacing-3,12px);}
+.wind-role-choices legend {color:var(--foreground-muted);padding:0 var(--spacing-2,8px);}
+.wind-role-choices label,.wind-inline {display:inline-flex;align-items:center;gap:var(--spacing-2,8px);}
+.wind-role-choices input,.wind-inline input {accent-color:var(--brand);}
+.wind-field-stack {display:flex;flex-direction:column;gap:var(--spacing-2,8px);margin-top:var(--spacing-3,12px);}
+.wind-field-item {display:flex;align-items:center;gap:var(--spacing-2,8px);min-width:0;}
+.wind-field-item>button:first-child {flex:1;justify-content:space-between;min-width:0;}
+.wind-stage-section {border:1px solid var(--border-subtle);border-radius:var(--radius);padding:var(--spacing-3,12px);margin-top:var(--spacing-3,12px);background:var(--surface-raised);}
+.wind-stage-section .wind-section-head {margin-bottom:var(--spacing-2,8px);}
+.wind-stage-section .wind-section-head label {flex:1;}
+.wind-stage-section .wind-section-head label input {max-width:26rem;}
+.wind-studio .wind-form {display:flex;flex-direction:column;gap:var(--spacing-3,12px);}
+.wind-studio .wind-form label {display:flex;flex-direction:column;gap:var(--spacing-1,4px);}
+.wind-studio .wind-form label.wind-inline {flex-direction:row;}
+.wind-studio .wind-form textarea {width:100%;min-height:6.5rem;border:1px solid var(--input);border-radius:var(--radius);padding:var(--spacing-2,8px);color:var(--foreground);background:var(--surface-raised);}
+.wind-studio .wind-form select {width:100%;}
+.wind-studio .wind-inline select {width:auto;}
+.wind-admin-workspace .wind-studio-workspace {align-items:start;}
+
+/* Apollo operator form steps and permitted attachment controls. */
+.wind-radio-options {display:flex;flex-direction:column;gap:var(--spacing-2,8px);}
+.wind-radio-options>span {display:flex;align-items:center;gap:var(--spacing-2,8px);}
+.wind-radio-options input[type="radio"],.wind-fields input[type="checkbox"] {accent-color:var(--brand);}
+.wind-fields input[type="file"] {max-width:100%;color:var(--foreground-muted);padding:var(--spacing-2,8px);border:1px dashed var(--border);border-radius:var(--radius);background:var(--surface-raised);}
+.wind-fields label {min-width:0;}
+.wind-rule-preview {max-height:18rem;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;background:var(--surface);border:1px solid var(--border-subtle);border-radius:var(--radius);padding:var(--spacing-3,12px);color:var(--foreground);font-size:var(--text-sm,0.875rem);}
+
+/* M3 operations: semantic Apollo surfaces, keyboard-first board and calendar. */
+.wind-board {display:grid;grid-template-columns:repeat(4,minmax(0,1fr));align-items:start;gap:var(--spacing-3,12px);}
+.wind-board-column {min-width:0;border:1px solid var(--border-subtle);border-radius:var(--radius);
+ background:var(--surface);padding:var(--spacing-3,12px);display:flex;flex-direction:column;gap:var(--spacing-3,12px);}
+.wind-board-column>header {display:flex;align-items:center;justify-content:space-between;gap:var(--spacing-2,8px);}
+.wind-board-column h2 {display:flex;gap:var(--spacing-2,8px);align-items:center;font-size:var(--text-sm,0.875rem);margin:0;}
+.wind-board-task {min-width:0;padding:var(--spacing-3,12px);display:flex;flex-direction:column;gap:var(--spacing-2,8px);}
+.wind-board-open {border:0;background:none;color:var(--foreground);padding:0;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:var(--spacing-1,4px);min-width:0;}
+.wind-board-open strong,.wind-board-open small {overflow-wrap:anywhere;}
+.wind-board-open small,.wind-board-meta time {color:var(--foreground-muted);}
+.wind-board-open:focus-visible,.wind-cal-day:focus-visible {outline:2px solid var(--brand);outline-offset:2px;}
+.wind-board-meta {display:flex;gap:var(--spacing-2,8px);align-items:center;justify-content:space-between;flex-wrap:wrap;font-size:var(--text-xs,0.75rem);}
+.wind-board-move {display:flex;flex-direction:column;gap:var(--spacing-1,4px);color:var(--foreground-muted);font-size:var(--text-xs,0.75rem);}
+.wind-board-move select {width:100%;min-width:0;color:var(--foreground);background:var(--surface-raised);border:1px solid var(--input);border-radius:var(--radius);padding:var(--spacing-1,4px);}
+.wind-day-summary {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--spacing-3,12px);}
+.wind-day-summary>div {display:flex;flex-direction:column;gap:var(--spacing-1,4px);padding:var(--spacing-3,12px);border:1px solid var(--border-subtle);border-radius:var(--radius);}
+.wind-day-summary strong {font-size:var(--text-xl,1.25rem);}
+.wind-day-summary span {color:var(--foreground-muted);}
+.wind-cal-weekday {font-size:var(--text-xs,0.75rem);color:var(--foreground-muted);text-align:center;font-weight:600;padding:var(--spacing-2,8px);}
+.wind-calendar {display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:var(--spacing-1,4px);}
+.wind-cal-day {min-width:0;min-height:76px;padding:var(--spacing-2,8px);display:flex;flex-direction:column;align-items:flex-start;gap:var(--spacing-1,4px);text-align:left;
+ color:var(--foreground);background:var(--surface);border:1px solid var(--border-subtle);border-radius:var(--radius);cursor:pointer;}
+.wind-cal-day.outside {color:var(--foreground-muted);background:var(--surface-raised);}
+.wind-cal-day.today time {font-weight:700;}
+.wind-cal-day.selected {border:2px solid var(--brand);background:var(--brand-subtle);}
+.wind-cal-day small {font-size:var(--text-xs,0.75rem);overflow-wrap:anywhere;}
+.wind-task-dialog {width:min(880px,calc(100vw - 2rem));max-height:90dvh;overflow-y:auto;}
+.wind-task-summary {margin-top:var(--spacing-3,12px);}
+.wind-task-facts {display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--spacing-3,12px);}
+.wind-task-facts>div {min-width:0;padding:var(--spacing-2,8px);border:1px solid var(--border-subtle);border-radius:var(--radius);}
+.wind-task-facts dt {font-size:var(--text-xs,0.75rem);color:var(--foreground-muted);}
+.wind-task-facts dd {margin:var(--spacing-1,4px) 0 0;overflow-wrap:anywhere;}
+.wind-task-related {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--spacing-4,16px);margin-top:var(--spacing-4,16px);}
+.wind-task-related>section {min-width:0;border-top:1px solid var(--border-subtle);padding-top:var(--spacing-3,12px);}
+.wind-task-related h3 {display:flex;gap:var(--spacing-2,8px);align-items:center;}
+.wind-check-row {display:flex;justify-content:space-between;gap:var(--spacing-2,8px);align-items:center;margin-bottom:var(--spacing-2,8px);}
+.wind-check-row label {display:flex;align-items:center;gap:var(--spacing-2,8px);min-width:0;}
+.wind-task-comment {border-bottom:1px solid var(--border-subtle);padding:var(--spacing-2,8px) 0;overflow-wrap:anywhere;}
+.wind-task-comment p {white-space:pre-wrap;}
+@media(max-width:1100px){.wind-board {grid-template-columns:repeat(2,minmax(0,1fr));}}
+@media(max-width:700px){
+ .wind-board,.wind-task-related {grid-template-columns:1fr;}
+ .wind-task-facts {grid-template-columns:1fr;}
+ .wind-cal-day {min-height:64px;padding:var(--spacing-1,4px);}
+ .wind-cal-day small {font-size:0.65rem;}
+}
+
+/* M4 process routing, governed form fields and response review. */
+.wind-process-mappings,.wind-process-routes,.wind-form-visibility {display:flex;flex-direction:column;gap:var(--spacing-3,12px);border-top:1px solid var(--border-subtle);margin-top:var(--spacing-3,12px);padding-top:var(--spacing-3,12px);}
+.wind-process-mappings h3,.wind-process-routes h3,.wind-form-visibility h3 {margin:0;font-size:var(--text-sm,0.875rem);}
+.wind-process-mappings label {display:flex;flex-direction:column;gap:var(--spacing-1,4px);}
+.wind-route-row,.wind-visibility-row {display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr) minmax(0,1.1fr) auto;gap:var(--spacing-2,8px);align-items:end;padding:var(--spacing-2,8px);border:1px solid var(--border-subtle);border-radius:var(--radius);}
+.wind-visibility-row {grid-template-columns:repeat(3,minmax(0,1fr)) auto;}
+.wind-route-row label,.wind-visibility-row label {min-width:0;display:flex;flex-direction:column;gap:var(--spacing-1,4px);}
+.wind-route-row select,.wind-visibility-row select {max-width:100%;width:100%;min-width:0;padding:var(--spacing-2,8px);background:var(--surface-raised);border:1px solid var(--input);border-radius:var(--radius);color:var(--foreground);}
+.wind-stage-details {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--spacing-2,8px);min-width:0;flex:1;}
+.wind-stage-details label {min-width:0;}
+.wind-preview-field {display:flex;flex-direction:column;gap:var(--spacing-1,4px);}
+.wind-preview-label {font-weight:600;}
+.wind-response-answers {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--spacing-2,8px);}
+.wind-response-answers>div {border:1px solid var(--border-subtle);padding:var(--spacing-3,12px);border-radius:var(--radius);overflow-wrap:anywhere;}
+.wind-response-answers dt {color:var(--foreground-muted);font-size:var(--text-xs,0.75rem);}
+.wind-response-answers dd {margin:var(--spacing-2,8px) 0 0;white-space:pre-wrap;}
+.wind-download-link {display:inline-flex;align-items:center;gap:var(--spacing-2,8px);font-size:var(--text-sm,0.875rem);padding:var(--spacing-2,8px);border:1px solid var(--border-subtle);color:var(--foreground);border-radius:var(--radius);text-decoration:none;}
+.wind-download-link:hover {background:var(--surface);}
+.wind-download-link:focus-visible {outline:2px solid var(--brand);outline-offset:2px;}
+@media(max-width:900px) {.wind-route-row {grid-template-columns:repeat(2,minmax(0,1fr));}.wind-route-row>button {grid-column:span 2;justify-self:end;}}
+@media(max-width:700px) {.wind-visibility-row,.wind-route-row,.wind-stage-details,.wind-response-answers {grid-template-columns:1fr;}
+ .wind-route-row>button {grid-column:auto;justify-self:end;}
+ .wind-process-mappings,.wind-process-routes,.wind-form-visibility {min-width:0;}}
+
+/* M4 governed form connections: compact Apollo semantic layout. */
+.wind-connection-grid {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--spacing-4,16px);align-items:start;}
+.wind-connection-grid>.wind-surface {min-width:0;display:flex;flex-direction:column;gap:var(--spacing-3,12px);}
+.wind-connection-grid h3,.wind-connection-grid h4 {margin:0;}
+.wind-connection-grid label,.wind-mapping-options label {min-width:0;display:flex;flex-direction:column;gap:var(--spacing-1,4px);}
+.wind-connection-grid label.wind-inline {flex-direction:row;align-items:center;}
+.wind-connection-grid select {width:100%;max-width:100%;padding:var(--spacing-2,8px);color:var(--foreground);background:var(--surface-raised);border:1px solid var(--input);border-radius:var(--radius);}
+.wind-mapping-options {display:flex;flex-direction:column;gap:var(--spacing-2,8px);padding:var(--spacing-3,12px);border:1px solid var(--border-subtle);border-radius:var(--radius);}
+.wind-autofill-lookup {display:flex;align-items:flex-end;gap:var(--spacing-2,8px);flex-wrap:wrap;margin:var(--spacing-3,12px) 0;padding:var(--spacing-3,12px);border:1px solid var(--border-subtle);border-radius:var(--radius);}
+.wind-autofill-lookup label {display:flex;flex-direction:column;gap:var(--spacing-1,4px);flex:1;min-width:180px;}
+.wind-autofill-lookup p {flex-basis:100%;margin:0;}
+@media(max-width:850px) {.wind-connection-grid {grid-template-columns:1fr;}}
+
+/* P0 integration administration: no horizontal page overflow at 320px. */
+[data-surface="admin-integrations"],
+[data-surface="integration-controls"],
+[data-surface="m365-controls"] {min-width:0;max-width:100%;}
+[data-surface="admin-integrations"] .wind-surface {min-width:0;max-width:100%;overflow-wrap:anywhere;}
+[data-surface="admin-integrations"] .wind-register-row,
+[data-surface="admin-integrations"] .wind-section-head {flex-wrap:wrap;min-width:0;}
+[data-surface="admin-integrations"] .wind-register-row>div {min-width:0;flex-basis:100%;overflow-wrap:anywhere;}
+[data-surface="admin-integrations"] .wind-form,
+[data-surface="admin-integrations"] .wind-form label {min-width:0;max-width:100%;}
+[data-surface="admin-integrations"] input:not([type="checkbox"]),
+[data-surface="admin-integrations"] select,
+[data-surface="admin-integrations"] textarea {max-width:100%;min-width:0;width:100%;}
+[data-surface="admin-integrations"] code,
+[data-surface="admin-integrations"] pre {white-space:pre-wrap;overflow-wrap:anywhere;}
+@media(max-width:600px) {
+ [data-surface="admin-integrations"] .wind-actions {align-items:flex-start;}
+ [data-surface="admin-integrations"] .wind-section-head>div {min-width:0;flex-basis:100%;}
+}
+
+
+/* P0 alert center: preserve the 320px shell while keeping an accessible alert count. */
+@media(max-width:480px) {
+ .wind-topbar {gap:6px;padding-inline:10px;}
+ .wind-breadcrumb {display:none;}
+ .wind-top-actions {gap:6px;}
+ .workspace-switch select {width:106px;}
+}
+
+@media(max-width:480px) {
+ [data-surface="alert-center"] .wind-mini-task {flex-wrap:wrap;align-items:flex-start;}
+ [data-surface="alert-center"] .wind-mini-task>div {flex-basis:100%;overflow-wrap:anywhere;}
+ [data-surface="alert-center"] .wind-mini-task button {max-width:100%;}
+}
+
+/* Tablet shell: the extra Alert Center control must not push navigation beyond
+   the available content width beside the persistent desktop sidebar. */
+@media(min-width:751px) and (max-width:950px) {
+ .wind-topbar {gap:8px;padding-inline:12px;}
+ .wind-top-actions {gap:6px;flex-shrink:0;}
+ .wind-topbar .hide-mobile {display:none;}
+ .wind-topbar .workspace-switch select {min-width:0;width:120px;max-width:120px;}
+ .wind-breadcrumb {min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;}
+}
+
+/* Board interaction: drag affordance is enhancement; select remains keyboard/touch fallback. */
+.wind-board-task[draggable="true"] {cursor:grab;}
+.wind-board-task[draggable="true"]:active {cursor:grabbing;}
+.wind-board-column[data-drop-target="true"] {outline:2px solid var(--foreground-accent);outline-offset:2px;}
+@media (prefers-reduced-motion:reduce) {
+ .wind-board-task[draggable="true"] {transition:none;}
+}

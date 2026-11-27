@@ -1,0 +1,34 @@
+{
+  "release": "TaskAFDY Studio v5.4 M2 Process Execution \u2014 Staging",
+  "baseline_sha256": "f677e44b4bb8cfe062dae6472fc5672ea1d19c4dc2f524294ce068b4186e206d",
+  "production_authorized": false,
+  "automated_regression": {
+    "modules": 44,
+    "tests": 432,
+    "failures": 0
+  },
+  "migration": {
+    "status": "PASS",
+    "from_tables": 58,
+    "to_tables": 59,
+    "data": "synthetic fixture only"
+  },
+  "browser": {
+    "status": "BLOCKED",
+    "reason": "ERR_BLOCKED_BY_ADMINISTRATOR on localhost"
+  },
+  "source_files_changed": [
+    "process_execution.py",
+    "process_foundation.py",
+    "server.py",
+    "Dockerfile",
+    "static/app.js",
+    "static/process_ui.js",
+    "static/index.html",
+    "static/service-worker.js"
+  ],
+  "new_tests": [
+    "tests/test_m2_process_execution.py",
+    "tests/migration_m2_acceptance.py"
+  ]
+}

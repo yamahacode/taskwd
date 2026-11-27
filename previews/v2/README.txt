@@ -1,0 +1,1 @@
+Screenshots generated from the TaskAFDY Studio web interface with illustrative example data. Actual records are created and held locally on your device.\n

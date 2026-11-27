@@ -1,0 +1,155 @@
+/* TaskAFDY component layer v5.2 — locally authored, no third-party UI assets.
+   Loaded after the legacy layout sheet; only shared interactive patterns and
+   administration builders are adjusted. */
+:where(button, a, [role="button"], [tabindex="0"], input, select, textarea):focus-visible {
+  outline: 3px solid var(--ds-focus);
+  outline-offset: 2px;
+}
+:where(input, select, textarea, .field)[aria-invalid="true"],
+:where(input, select, textarea, .field):user-invalid {
+  border-color: var(--red);
+  box-shadow: 0 0 0 2px var(--ds-danger-surface);
+}
+:where(input, select, textarea, .field):disabled {
+  opacity: var(--ds-disabled-opacity);
+  cursor: not-allowed;
+}
+:where(.btn, .icon-action, .circle-icon, .nav-link, .fb-type-button, .wf-template, .admin-shortcut) {
+  transition: background-color var(--ds-motion-fast) ease, border-color var(--ds-motion-fast) ease,
+              box-shadow var(--ds-motion-fast) ease;
+}
+.btn {
+  min-height: var(--ds-control-height);
+  gap: var(--space-2);
+  border-radius: var(--radius-control);
+}
+.btn.primary {
+  background: var(--ds-interactive-bg);
+  border-color: var(--ds-interactive-bg);
+  color: var(--ds-interactive-text);
+}
+.btn.primary:hover:not(:disabled) { filter: brightness(.92); }
+.btn:disabled, .icon-action:disabled {
+  opacity: var(--ds-disabled-opacity);
+  cursor: not-allowed;
+}
+.btn[aria-busy="true"], [data-loading="true"] { cursor: progress; }
+.btn[aria-busy="true"]::after {
+  content: "";
+  width: 12px;
+  height: 12px;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  border-radius: 50%;
+  animation: ds-spin .65s linear infinite;
+}
+@keyframes ds-spin { to { transform: rotate(360deg); } }
+:where(.field, input:not([type="checkbox"]), textarea, select) {
+  min-height: var(--ds-control-height);
+  border-radius: var(--radius-control);
+}
+:where(.field, input, textarea, select):focus-visible {
+  border-color: var(--ds-focus);
+}
+:where(.field, input, textarea, select)[aria-describedby] { scroll-margin-block: var(--space-4); }
+:where(.form-field, .fb-property-body, .wf-step-panel) :where(label) { line-height: 1.45; }
+:where(.form-field, .fb-property-body) :where(.small-note, .help-text, .field-hint) {
+  display: block;
+  margin-block-start: var(--space-1);
+  color: var(--muted);
+}
+:where(.card, .modal, .settings-card, .wf-step-panel, .fb-library, .fb-inspector) {
+  border-radius: var(--radius-surface);
+}
+:where(.table-scroll, .table-wrap, .work-ledger, .invoice-ledger) {
+  overflow-x: auto;
+  overscroll-behavior-inline: contain;
+}
+:where(table) { border-collapse: collapse; }
+:where(table) th { text-align: start; }
+:where(table) th, :where(table) td { vertical-align: middle; }
+:where(.badge, .count-chip) {
+  font-variant-numeric: tabular-nums;
+  white-space: nowrap;
+}
+:where(.modal-overlay) { background: var(--ds-layer-overlay); }
+.modal { max-height: min(90dvh, 850px); overscroll-behavior: contain; }
+:where(.modal-head, .modal-foot) { gap: var(--space-3); }
+:where(.modal-body) { min-width: 0; }
+.toast {
+  max-width: min(420px, calc(100vw - 32px));
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+.toast.error { background: #9C2838; }
+:where(.settings-card, .admin-shortcut) { min-width: 0; }
+:where(.setting-row) { border-bottom-color: var(--line); }
+:where(.setting-row) code { overflow-wrap: anywhere; }
+:where(.nav-link, .admin-shortcut)[aria-current="page"] {
+  background: var(--accent-soft);
+  color: var(--accent-text);
+}
+/* Workflow editor: make stages and active drop destinations legible. */
+.wf-editor-shell { min-width: 0; }
+.wf-step-panel {
+  border-color: var(--line);
+  scroll-margin-block: var(--space-8);
+}
+.wf-step-panel:focus-within { border-color: var(--ds-focus); }
+:where(.wf-step-panel, .wf-design-header, .wf-editor-head) :where(h2, h3) {
+  overflow-wrap: anywhere;
+}
+:where(.wf-step-panel, .wf-editor-head) :where(.btn, .icon-action):focus-visible {
+  outline-offset: 3px;
+}
+:where(.wf-step-panel, .wf-editor-shell) [draggable="true"] { cursor: grab; }
+:where(.wf-step-panel, .wf-editor-shell) [draggable="true"]:active { cursor: grabbing; }
+/* Form builder: clear selection and drop affordances with a keyboard alternative. */
+.fb-layout { min-width: 0; }
+.fb-field-shell {
+  scroll-margin-block: var(--space-6);
+  transition: box-shadow var(--ds-motion-fast) ease, border-color var(--ds-motion-fast) ease;
+}
+.fb-field-shell[draggable="true"] { cursor: grab; }
+.fb-field-shell[draggable="true"]:active { cursor: grabbing; }
+.fb-field-shell:focus-visible,
+.fb-field-shell.selected:focus-within {
+  outline: 3px solid var(--ds-focus);
+  outline-offset: 2px;
+}
+.fb-type-button:focus-visible {
+  outline: 3px solid var(--ds-focus);
+  outline-offset: -3px;
+}
+.fb-property-body { min-width: 0; }
+.fb-property-body :where(input, textarea, select) { max-width: 100%; }
+.fb-field-move button { min-width: 36px; min-height: 36px; }
+/* Data Setup and editor controls: consistent multi-action spacing. */
+:where(.settings-card, .setting-row, .admin-shortcuts) :where(.btn) { margin-block: var(--space-1); }
+:where(.settings-card, .setting-row) :where(input, textarea, select) { max-width: 100%; }
+:where(.admin-shortcut, .fb-type-button, .nav-link, .wf-step-panel) { scroll-margin-block: var(--space-6); }
+:where(.work-row, .board-card, .fb-field-shell, .wf-step-panel):focus-within {
+  box-shadow: 0 0 0 1px var(--ds-focus);
+}
+/* Wider tap targets on small screens, without changing desktop information density. */
+@media (max-width: 760px) {
+  :where(.btn, .icon-action, .circle-icon, .fb-type-button, .fb-field-move button) {
+    min-height: var(--ds-touch-target);
+  }
+  :where(.modal-foot) { flex-wrap: wrap; }
+  :where(.modal-foot) .btn { flex: 1 1 auto; }
+}
+@media (prefers-reduced-motion: reduce) {
+  :where(.btn, .icon-action, .circle-icon, .nav-link, .fb-type-button,
+         .wf-template, .admin-shortcut, .fb-field-shell) {
+    transition-duration: 0.01ms !important;
+  }
+  .btn[aria-busy="true"]::after { animation-duration: 1.8s; }
+}
+@media (forced-colors: active) {
+  :where(.btn, .nav-link, .fb-field-shell, .wf-step-panel, .modal) { border: 1px solid CanvasText; }
+  :where(button, a, [role="button"], [tabindex="0"], input, select, textarea):focus-visible {
+    outline: 3px solid Highlight;
+  }
+  :where(.btn.primary, .nav-link.active) { forced-color-adjust: auto; }
+}

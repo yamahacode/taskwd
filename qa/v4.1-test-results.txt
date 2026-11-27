@@ -1,0 +1,384 @@
+Spreadsheet runtime warmup failed during python startup
+Traceback (most recent call last):
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/patches/warm_spreadsheet_runtime_on_startup.py", line 26, in warm_spreadsheet_runtime_on_startup
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 785, in warm_spreadsheet_runtime
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 718, in _warm_feature_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/spreadsheet_warmup.py", line 509, in _warm_drawing_and_image_flows
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/generated/interface/models.py", line 32861, in bring_to_front
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/remote.py", line 764, in __call__
+  File "/tmp/tmp.QlpUkOUI9D/artifact_tool_v2-2.8.66/artifact_tool/rpc/client.py", line 175, in call
+artifact_tool.rpc.client.RemoteError: Element ordering requires an owning element collection.
+127.0.0.1 - - [15/Nov/2026 21:01:39] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:39] "POST /api/w/1/forms HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/w/1/members HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/w/1/forms/1/connections HTTP/1.1" 403 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "PATCH /api/w/1/forms/1/connections HTTP/1.1" 403 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/w/1/forms/1/connections HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "PATCH /api/w/1/forms/1/connections HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "PATCH /api/w/1/forms/1/connections HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "PATCH /api/w/1/forms/1/connections HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "PATCH /api/w/1/forms/1 HTTP/1.1" 409 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/w/1/forms/1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "PATCH /api/w/1/forms/1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/w/1/forms/1/connections HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "PATCH /api/w/1/forms/1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/w/1/forms/1/connections HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/w/4/forms HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/w/4/workflows HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/w/4/members HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/w/4/forms/2/submissions HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/w/6/forms HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/w/6/members HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/w/6/work-items HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "PATCH /api/w/6/forms/3/connections HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/w/6/members HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/w/6/forms/3/submissions HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/w/6/tasks HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "PATCH /api/w/6/forms/3/connections HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/w/6/forms/3/submissions HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/w/6/tasks HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/w/9/forms HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/w/9/members HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/w/9/tasks HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/w/9/forms/4/connections/preview HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/w/9/tasks HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "PATCH /api/w/9/forms/4/connections HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/workflows/4 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "PATCH /api/workflows/4 HTTP/1.1" 409 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "DELETE /api/workflows/4 HTTP/1.1" 409 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/w/9/forms/4/submissions HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/w/9/tasks HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/w/9/work-items HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/w/9/events HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/w/9/form-submissions/4 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/w/9/form-submissions/4 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:40] "GET /api/w/9/form-submissions/4 HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/1/forms HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/1/workflows HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/1/members HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/1/forms/1/submissions HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/1/work-items HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/1/forms/1/submissions HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/1/work-items HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/1/tasks HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/1/form-submissions/2 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/1/workflow-runs HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/1/form-submissions/1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/1/workflows/preview HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/1/work-items HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/1/workflows HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/3/forms HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/3/members HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/3/forms HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/3/forms/2 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/3/forms HTTP/1.1" 403 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "PATCH /api/w/3/forms/2 HTTP/1.1" 403 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/3/forms/2/submissions HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/3/members HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/3/forms HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/3/forms/2 HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/3/forms/2/submissions HTTP/1.1" 403 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/3/forms HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/3/forms HTTP/1.1" 401 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/3/forms/2/submissions HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/3/forms/2/submissions HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/auth/register HTTP/1.1" 201 -
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f80557c1f10>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f80557cb110>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f8053549410>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/json/encoder.py:252: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f8053549610>
+  _iterencode = c_make_encoder(
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/3/members HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/3/forms/2/submissions HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/3/form-submissions/3 HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/8/forms HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/8/members HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/8/forms HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/8/forms/3 HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/8/forms/3/submissions HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/8/export HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/w/8/export HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/10/forms HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/10/forms HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/10/forms HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/10/forms HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/10/forms/4/submissions HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/10/forms/4/submissions HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/10/forms/4/submissions HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/11/forms HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/11/members HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/11/forms/5/uploads HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/11/forms/5/uploads HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/11/members HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/11/forms/5/submissions HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:41] "POST /api/w/11/forms/5/submissions HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/11/form-submissions/5 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/11/form-files/1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/11/form-files/1 HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/11/form-files/1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/11/forms/5/submissions HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/14/forms HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/14/members HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/14/forms HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/14/forms/6 HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "PATCH /api/w/14/forms/6 HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "PATCH /api/w/14/forms/6 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/14/forms/6/submissions HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/14/forms/6/submissions HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/14/forms/6/submissions HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/14/form-submissions/6 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "PATCH /api/w/14/forms/6 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/14/form-submissions/6 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/14/forms HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "DELETE /api/w/14/forms/6 HTTP/1.1" 409 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "PATCH /api/w/14/form-submissions/6 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/14/form-submissions/6 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/1/tasks HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/1/invoices HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/1/projects HTTP/1.1" 403 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/2/projects HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/2/tasks HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/2/summary HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "PATCH /api/tasks/1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/2/summary HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/2/events HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/2/events HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/2/clients HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/2/invoices HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/2/invoices HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/invoices/1/pdf HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "PATCH /api/invoices/1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/2/invoices HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/2/tasks HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/invoices/1/pdf HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/2/members HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/2/tasks HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/2/tasks HTTP/1.1" 403 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/2/summary HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "DELETE /api/events/1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/2/events HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/4/sample HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/4/tasks HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/w/4/sample HTTP/1.1" 409 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/tasks/2/checklist HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "PATCH /api/tasks/2/checklist/1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/tasks/2/checklist HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "PATCH /api/tasks/2/checklist/1 HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/tasks/2/comments HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/tasks/2/comments HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/4/activity HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/4/export HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/tasks/2/comments HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/w/4/export HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "POST /api/tasks/2/checklist HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "DELETE /api/tasks/2/comments/1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:42] "GET /api/tasks/2/comments HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "POST /api/w/6/work-items HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "GET /api/w/6/work-items HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "GET /api/w/6/projects HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "GET /api/w/6/summary HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "POST /api/w/6/tasks HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "GET /api/w/6/tasks HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "PATCH /api/work-items/5 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "GET /api/w/6/work-items HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "GET /api/w/6/tasks HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "GET /api/w/6/activity HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "PATCH /api/tasks/9 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "GET /api/w/6/summary HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "GET /api/work-items/5 HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "GET /api/w/6/work-items HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "DELETE /api/work-items/5 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "GET /api/w/6/tasks HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "GET /api/w/6/summary HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:01:43] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "POST /api/w/3/members HTTP/1.1" 201 -
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f80502d2010>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/socketserver.py:664: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f80502d2210>
+  self[:] = (thread for thread in self if thread.is_alive())
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+127.0.0.1 - - [15/Nov/2026 21:02:02] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "POST /api/w/3/tasks HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "POST /api/w/3/tasks HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "GET /api/w/3/tasks?scope=mine HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "GET /api/w/3/tasks?scope=mine HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "GET /api/w/3/tasks?scope=all HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "GET /api/w/3/tasks?scope=invalid HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "POST /api/w/6/clients HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "POST /api/w/6/invoices HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "POST /api/invoices/1/send HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "GET /api/invoices/1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "POST /api/w/7/clients HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "POST /api/w/7/invoices HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "POST /api/invoices/2/send HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:02] "GET /api/invoices/2 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "POST /api/w/8/clients HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "POST /api/w/8/invoices HTTP/1.1" 201 -
+Invoice SMTP delivery failed: ConnectionRefusedError
+127.0.0.1 - - [15/Nov/2026 21:02:03] "POST /api/invoices/3/send HTTP/1.1" 502 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "GET /api/invoices/3 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "POST /api/w/9/members HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "POST /api/w/9/members HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "PATCH /api/w/9/members/11 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "GET /api/w/9/members HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "DELETE /api/w/9/members/11 HTTP/1.1" 403 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "DELETE /api/w/9/members/9 HTTP/1.1" 409 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "PATCH /api/w/9/members/9 HTTP/1.1" 409 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "POST /api/w/9/tasks HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "DELETE /api/w/9/members/10 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "GET /api/tasks/3 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:03] "GET /api/w/9/tasks HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/1/tasks HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/1/workflows HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/w/1/workflows HTTP/1.1" 404 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/me HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/1/members HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/w/1/workflows HTTP/1.1" 403 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/1/workflows HTTP/1.1" 403 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/w/1/workflow-runs HTTP/1.1" 403 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/1/workflows/preview HTTP/1.1" 403 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/1/workflows HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/1/workflows HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/1/workflows HTTP/1.1" 400 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/3/workflows HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/3/tasks HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/tasks/2/comments HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/w/3/workflow-runs HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/4/tasks HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/4/workflows/preview HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/tasks/3 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/4/workflows HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/w/4/workflows HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/4/tasks HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/tasks/4 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/tasks/4/comments HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/w/4/workflow-runs HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/w/4/workflow-runs HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/4/workflows/preview HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/w/4/workflow-runs HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/tasks/4/comments HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "PATCH /api/workflows/3 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/w/4/workflows HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/4/tasks HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/tasks/5 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "DELETE /api/workflows/3 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/w/4/workflows HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/w/4/workflow-runs HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/5/workflows HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/5/workflows HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/5/tasks HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/tasks/6 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "PATCH /api/tasks/6 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/tasks/6 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/tasks/6 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/w/5/workflow-runs HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "PATCH /api/tasks/6 HTTP/1.1" 200 -
+/usr/lib/python3.13/email/parser.py:49: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f8053cd1a10>
+  feedparser = FeedParser(self._class, policy=self.policy)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+/usr/lib/python3.13/email/parser.py:49: ResourceWarning: unclosed database in <sqlite3.Connection object at 0x7f8053cd1c10>
+  feedparser = FeedParser(self._class, policy=self.policy)
+ResourceWarning: Enable tracemalloc to get the object allocation traceback
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/tasks/6 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/w/5/workflow-runs HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/auth/register HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/6/workflows HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/6/workflows HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/6/work-items HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/w/6/tasks HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/tasks/7/comments HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/6/clients HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/6/workflows HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "POST /api/w/6/invoices HTTP/1.1" 201 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "PATCH /api/invoices/1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "PATCH /api/invoices/1 HTTP/1.1" 200 -
+127.0.0.1 - - [15/Nov/2026 21:02:04] "GET /api/w/6/tasks HTTP/1.1" 200 -
+----------------------------------------------------------------------
+Ran 52 tests in 25.088s
+
+OK
+
+JS syntax check codes: {'app.js': 0, 'workflow_ui.js': 0, 'forms_ui.js': 0, 'connections_ui.js': 0, 'service-worker.js': 0}

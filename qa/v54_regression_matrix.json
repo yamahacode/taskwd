@@ -1,0 +1,296 @@
+{
+  "modules": 41,
+  "pass": 41,
+  "fail": 0,
+  "timeout": 0,
+  "tests": 390,
+  "details": [
+    {
+      "module": "test_alignment_v522",
+      "status": "PASS",
+      "count": 5,
+      "seconds": 1.17,
+      "detail": ""
+    },
+    {
+      "module": "test_custom_controls",
+      "status": "PASS",
+      "count": 4,
+      "seconds": 1.22,
+      "detail": ""
+    },
+    {
+      "module": "test_design_system",
+      "status": "PASS",
+      "count": 7,
+      "seconds": 1.27,
+      "detail": ""
+    },
+    {
+      "module": "test_form_connections",
+      "status": "PASS",
+      "count": 4,
+      "seconds": 2.87,
+      "detail": ""
+    },
+    {
+      "module": "test_forms",
+      "status": "PASS",
+      "count": 6,
+      "seconds": 2.97,
+      "detail": ""
+    },
+    {
+      "module": "test_offline_readiness",
+      "status": "PASS",
+      "count": 3,
+      "seconds": 2.87,
+      "detail": ""
+    },
+    {
+      "module": "test_server",
+      "status": "PASS",
+      "count": 4,
+      "seconds": 1.69,
+      "detail": ""
+    },
+    {
+      "module": "test_startup_paths",
+      "status": "PASS",
+      "count": 4,
+      "seconds": 1.04,
+      "detail": ""
+    },
+    {
+      "module": "test_v42_workflows",
+      "status": "PASS",
+      "count": 14,
+      "seconds": 3.86,
+      "detail": ""
+    },
+    {
+      "module": "test_v43_safety",
+      "status": "PASS",
+      "count": 15,
+      "seconds": 3.75,
+      "detail": ""
+    },
+    {
+      "module": "test_v44_access",
+      "status": "PASS",
+      "count": 14,
+      "seconds": 5.14,
+      "detail": ""
+    },
+    {
+      "module": "test_v44_approval",
+      "status": "PASS",
+      "count": 13,
+      "seconds": 5.27,
+      "detail": ""
+    },
+    {
+      "module": "test_v44_data_setup",
+      "status": "PASS",
+      "count": 14,
+      "seconds": 3.81,
+      "detail": ""
+    },
+    {
+      "module": "test_v44_m365",
+      "status": "PASS",
+      "count": 15,
+      "seconds": 4.65,
+      "detail": ""
+    },
+    {
+      "module": "test_v44_migration",
+      "status": "PASS",
+      "count": 1,
+      "seconds": 0.92,
+      "detail": ""
+    },
+    {
+      "module": "test_v44_queue",
+      "status": "PASS",
+      "count": 11,
+      "seconds": 3.2,
+      "detail": ""
+    },
+    {
+      "module": "test_v45_builder",
+      "status": "PASS",
+      "count": 15,
+      "seconds": 5.03,
+      "detail": ""
+    },
+    {
+      "module": "test_v46_webhooks",
+      "status": "PASS",
+      "count": 16,
+      "seconds": 3.5,
+      "detail": ""
+    },
+    {
+      "module": "test_v47_integrations",
+      "status": "PASS",
+      "count": 20,
+      "seconds": 4.1,
+      "detail": ""
+    },
+    {
+      "module": "test_v481_audit_guard",
+      "status": "PASS",
+      "count": 1,
+      "seconds": 0.83,
+      "detail": ""
+    },
+    {
+      "module": "test_v481_migration_rehearsal",
+      "status": "PASS",
+      "count": 2,
+      "seconds": 0.93,
+      "detail": ""
+    },
+    {
+      "module": "test_v48_assurance",
+      "status": "PASS",
+      "count": 4,
+      "seconds": 1.08,
+      "detail": ""
+    },
+    {
+      "module": "test_v48_security",
+      "status": "PASS",
+      "count": 6,
+      "seconds": 1.62,
+      "detail": ""
+    },
+    {
+      "module": "test_v49_advanced",
+      "status": "PASS",
+      "count": 18,
+      "seconds": 5.85,
+      "detail": ""
+    },
+    {
+      "module": "test_v4_pwa",
+      "status": "PASS",
+      "count": 2,
+      "seconds": 0.89,
+      "detail": ""
+    },
+    {
+      "module": "test_v4_release",
+      "status": "PASS",
+      "count": 8,
+      "seconds": 7.31,
+      "detail": ""
+    },
+    {
+      "module": "test_v4_ux_focus",
+      "status": "PASS",
+      "count": 8,
+      "seconds": 0.9,
+      "detail": ""
+    },
+    {
+      "module": "test_v50_assurance",
+      "status": "PASS",
+      "count": 18,
+      "seconds": 5.31,
+      "detail": ""
+    },
+    {
+      "module": "test_v50_mirrors",
+      "status": "PASS",
+      "count": 17,
+      "seconds": 5.24,
+      "detail": ""
+    },
+    {
+      "module": "test_v50_upgrade",
+      "status": "PASS",
+      "count": 1,
+      "seconds": 0.87,
+      "detail": ""
+    },
+    {
+      "module": "test_v511_closure",
+      "status": "PASS",
+      "count": 9,
+      "seconds": 1.14,
+      "detail": ""
+    },
+    {
+      "module": "test_v512_docs",
+      "status": "PASS",
+      "count": 4,
+      "seconds": 0.97,
+      "detail": ""
+    },
+    {
+      "module": "test_v51_form_mirrors",
+      "status": "PASS",
+      "count": 22,
+      "seconds": 5.98,
+      "detail": ""
+    },
+    {
+      "module": "test_v51_operations",
+      "status": "PASS",
+      "count": 14,
+      "seconds": 4.88,
+      "detail": ""
+    },
+    {
+      "module": "test_v521_compact_apollo",
+      "status": "PASS",
+      "count": 4,
+      "seconds": 0.82,
+      "detail": ""
+    },
+    {
+      "module": "test_v52_graph_auth",
+      "status": "PASS",
+      "count": 11,
+      "seconds": 0.79,
+      "detail": ""
+    },
+    {
+      "module": "test_v52_live_probe_contract",
+      "status": "PASS",
+      "count": 3,
+      "seconds": 0.94,
+      "detail": ""
+    },
+    {
+      "module": "test_v52_local_design_system",
+      "status": "PASS",
+      "count": 6,
+      "seconds": 0.91,
+      "detail": ""
+    },
+    {
+      "module": "test_v54_form_governance",
+      "status": "PASS",
+      "count": 16,
+      "seconds": 5.02,
+      "detail": ""
+    },
+    {
+      "module": "test_v54_workflow_impact",
+      "status": "PASS",
+      "count": 26,
+      "seconds": 6.84,
+      "detail": ""
+    },
+    {
+      "module": "test_workflows",
+      "status": "PASS",
+      "count": 5,
+      "seconds": 2.03,
+      "detail": ""
+    }
+  ]
+}
